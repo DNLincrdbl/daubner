@@ -49,7 +49,7 @@
   position: relative;
   z-index: 2;
   font-family: var(--font-display);
-  font-weight: 800;
+  font-weight: 700;
   font-size: clamp(1.4rem, 0.9rem + 1.3vw, 2.2rem);
   line-height: 1;
   letter-spacing: -0.04em;
