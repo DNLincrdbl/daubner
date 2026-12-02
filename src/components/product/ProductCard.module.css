@@ -1,0 +1,100 @@
+/* egy sütemény a vitrin üvegpolcán, alatta hajtott árcédula */
+.card {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  text-decoration: none;
+  color: var(--tinta);
+  height: 100%;
+}
+.visual {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.1;
+}
+/* az üvegpolc szakasza: a sor kártyái összefüggő polcot adnak */
+.visual::after {
+  content: "";
+  position: absolute;
+  left: calc(var(--shelf-gap, 2rem) / -2);
+  right: calc(var(--shelf-gap, 2rem) / -2);
+  bottom: 0;
+  height: 0.8rem;
+  background:
+    linear-gradient(var(--majolika-2), var(--majolika) 3px, transparent 3px),
+    linear-gradient(rgb(220 255 245 / 0.26), rgb(220 255 245 / 0.06));
+  box-shadow: 0 16px 20px -10px rgb(0 0 0 / 0.45);
+  pointer-events: none;
+}
+.img {
+  position: absolute;
+  left: 8%;
+  bottom: 0.15rem;
+  width: 84%;
+  height: auto;
+  transition: transform 0.5s var(--ease-out), opacity 0.35s;
+  transform-origin: 50% 92%;
+  border-radius: 14px;
+  filter: drop-shadow(0 6px 6px rgb(0 0 0 / 0.3));
+}
+.slice {
+  opacity: 0;
+  transform: translateX(10%);
+}
+.card:hover .img:not(.slice) {
+  transform: translateY(-5%) scale(1.04);
+}
+.hasSlice:hover .img:not(.slice) {
+  transform: translateX(-14%) scale(0.92);
+  opacity: 0.8;
+}
+.hasSlice:hover .slice {
+  opacity: 1;
+  transform: translateX(16%) translateY(-3%);
+}
+
+/* letisztult címkekártya – a szaloncukor-oldal kártyáinak nyelvén */
+.tag {
+  position: relative;
+  z-index: 1;
+  margin-top: 1rem;
+  width: 100%;
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.85rem 1rem 0.95rem;
+  color: var(--tinta);
+  background: var(--habcsok);
+  border-radius: 16px;
+  text-align: left;
+  transition: transform 0.45s var(--ease-out), box-shadow 0.45s var(--ease-out);
+}
+.card:hover .tag {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 30px -18px rgb(0 0 0 / 0.7);
+}
+.name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--zsolnay);
+}
+.price {
+  font-weight: 700;
+  color: var(--meggy);
+  font-size: 1rem;
+}
+.sizes {
+  display: grid;
+  font-size: 0.85rem;
+  color: rgb(42 29 26 / 0.75);
+  border-top: 1px solid rgb(42 29 26 / 0.1);
+  padding-top: 0.4rem;
+  margin-top: 0.25rem;
+}
+.card:focus-visible {
+  outline-color: var(--majolika);
+}

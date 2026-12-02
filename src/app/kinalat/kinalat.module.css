@@ -1,0 +1,120 @@
+.head {
+  position: relative;
+  background: var(--rozsa);
+  padding-top: clamp(4rem, 7vw, 6rem);
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+.headGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+.title {
+  font-size: clamp(2.4rem, 0.8rem + 5.4vw, 6.5rem);
+  line-height: 0.95;
+  color: var(--meggy);
+  text-shadow:
+    1px 1px 0 var(--rez),
+    2px 2px 0 var(--rez),
+    3px 3px 0 var(--rez),
+    4px 4px 0 var(--rez);
+}
+.intro {
+  max-width: 44rem;
+  font-size: var(--step-0);
+  color: var(--zsolnay);
+}
+.intro p:last-child {
+  margin-bottom: 0;
+}
+.intro a {
+  color: var(--meggy);
+  font-weight: 600;
+}
+
+/* a vitrin */
+.case {
+  position: relative;
+  padding: clamp(3rem, 6vw, 5rem) 0 clamp(4rem, 8vw, 7rem);
+  background:
+    radial-gradient(70% 30rem at 50% 0%, rgb(255 226 170 / 0.3), transparent 70%),
+    repeating-linear-gradient(90deg, transparent 0 79px, rgb(255 255 255 / 0.035) 79px 80px),
+    linear-gradient(var(--zsolnay-2), var(--zsolnay) 40rem);
+  border-top: 10px solid var(--zsolnay);
+  box-shadow: inset 0 3px 0 var(--majolika);
+}
+.grid {
+  --shelf-gap: clamp(1rem, 2.5vw, 2.5rem);
+  list-style: none;
+  margin-block: 0;
+  padding-block: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(14rem, 42%), 1fr));
+  gap: clamp(2.5rem, 4vw, 3.5rem) var(--shelf-gap);
+}
+@media (max-width: 800px) {
+  .headGrid {
+    grid-template-columns: 1fr;
+  }
+  .title {
+    font-size: var(--step-4);
+  }
+}
+
+/* árlista (kiegészítők) */
+.menu {
+  display: grid;
+  align-items: start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(2rem, 5vw, 5rem);
+}
+.menuGroup {
+  background: var(--habcsok);
+  color: var(--tinta);
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border-top: 5px solid var(--meggy);
+  box-shadow: 0 18px 30px -18px rgb(0 0 0 / 0.6);
+}
+.menuGroup:nth-child(odd) {
+  rotate: -0.6deg;
+}
+.menuGroup:nth-child(even) {
+  rotate: 0.5deg;
+}
+.menuGroup h2 {
+  font-size: var(--step-3);
+  margin-bottom: 0.4rem;
+  color: var(--zsolnay);
+}
+.menuLead {
+  margin-bottom: 1rem;
+}
+.menuList {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+.menuList li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding: 0.4rem 0;
+}
+.dots {
+  flex: 1;
+  border-bottom: 2px dotted rgb(42 29 26 / 0.35);
+  transform: translateY(-0.3em);
+  min-width: 1rem;
+}
+.menuNote {
+  margin-top: 1rem;
+  font-size: var(--step--1);
+  padding: 0.9rem 1.1rem;
+  background: var(--rozsa);
+}
+@media (max-width: 800px) {
+  .menu {
+    grid-template-columns: 1fr;
+  }
+}

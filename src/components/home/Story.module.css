@@ -1,0 +1,38 @@
+.root {
+  position: relative;
+  padding-block: clamp(5rem, 10vw, 9rem) clamp(4rem, 8vw, 7rem);
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+.flourish {
+  width: min(26rem, 80%);
+  color: var(--meggy);
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+.text {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  font-size: clamp(1.5rem, 0.8rem + 2.3vw, 2.9rem);
+  line-height: 1.12;
+  max-width: 30ch;
+  color: var(--zsolnay);
+  margin: 0;
+  text-wrap: balance;
+}
+.w {
+  display: inline;
+}
+.foot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-top: clamp(2.5rem, 5vw, 3.5rem);
+}
+.master {
+  width: 15rem;
+  height: auto;
+  mix-blend-mode: multiply;
+}

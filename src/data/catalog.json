@@ -1,0 +1,4851 @@
+{
+ "categories": [
+  {
+   "key": "tortak",
+   "title": "8-16 szeletes torták",
+   "intro": [
+    "Napi kínálatunkról kérjük, tájékozódjanak személyesen üzletünkben!\nAz ünnepi rendelési feltételekről az alábbi linkre kattintva tájékozódhat: [Ünnepi rendelés felvétel](/unnepi-rendeles)"
+   ],
+   "items": [
+    {
+     "title": "Pisztáciás csokimousse-torta",
+     "slug": "pisztacias-csokimousse-torta",
+     "image": "/img/pisztacias-csoki-mousse4-0.png",
+     "sliceImage": "/img/daubner-08-25-7-1000px.png",
+     "price": "9 050 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 7200 Ft",
+      "14 szelet: kb. 13600 Ft"
+     ]
+    },
+    {
+     "title": "Málnás csokimousse-torta",
+     "slug": "malnas-csokimousse-torta",
+     "image": "/img/malnas-csoki-mousse-masolata11.png",
+     "sliceImage": "/img/daubner-2021-02-06-60-1000px-0.png",
+     "price": "8 650 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 6900 Ft",
+      "14 szelet: kb. 13000 Ft"
+     ]
+    },
+    {
+     "title": "Madártej torta",
+     "slug": "madartej-torta",
+     "image": "/img/madartej-torta.png",
+     "sliceImage": "/img/madartej-tortaszelet-0.png",
+     "price": "7 950 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 6000 Ft",
+      "12 szelet: kb. 11100 Ft"
+     ]
+    },
+    {
+     "title": "Málnás madártej torta",
+     "slug": "ujdonsag-malnas-madartej-torta-0",
+     "image": "/img/malnas-madartejjo.png",
+     "sliceImage": "/img/daubner-2021-05-28-6-1000px-0.png",
+     "price": "8 150 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 7300 Ft",
+      "12 szelet: kb. 13900 Ft"
+     ]
+    },
+    {
+     "title": "E-80 torta",
+     "slug": "e-80-torta",
+     "image": "/img/e-80-1-0.png",
+     "sliceImage": "/img/e-80-tortaszelet.png",
+     "price": "8 500 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 6800 Ft",
+      "16 szelet: kb. 12800 Ft"
+     ]
+    },
+    {
+     "title": "Áfonyás rigótorta",
+     "slug": "afonyas-rigotorta",
+     "image": "/img/afonyas-rigo-torta.png",
+     "sliceImage": "/img/afonyas-rigo-tortaszelet-1-0.png",
+     "price": "7 650 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 6900 Ft",
+      "16 szelet: kb. 14500 Ft"
+     ]
+    },
+    {
+     "title": "Málnás túrótorta",
+     "slug": "malnas-turotorta",
+     "image": "/img/malnas-turo-omlesztett-masolata.png",
+     "sliceImage": "/img/malnas-turo-tortaszelet-0.png",
+     "price": "6 950 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 7000 Ft",
+      "14 szelet: kb. 14600 Ft"
+     ]
+    },
+    {
+     "title": "Szedres sarlott torta",
+     "slug": "szedres-sarlott-torta",
+     "image": "/img/szedres-sarlott-torta.png",
+     "sliceImage": "/img/szedres-sarlott-tortaszelet-0.png",
+     "price": "6 400 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 6400 Ft",
+      "16 szelet: kb. 12800 Ft"
+     ]
+    },
+    {
+     "title": "Csokoládétorta",
+     "slug": "csokoladetorta",
+     "image": "/img/csoki-torta-2018.png",
+     "sliceImage": "/img/csokolade-tortaszelet.png",
+     "price": "7 800 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 7000 Ft",
+      "16 szelet: kb. 12900 Ft"
+     ]
+    },
+    {
+     "title": "Narancsos trüffeltorta",
+     "slug": "narancsos-truffeltorta",
+     "image": "/img/narancsos-truffel-2023-0.png",
+     "sliceImage": "/img/narancsos-truffel-tortaszelet-2.png",
+     "price": "7 850 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 5900 Ft",
+      "16 szelet: kb. 11000 Ft"
+     ]
+    },
+    {
+     "title": "Nosztalgia torta",
+     "slug": "nosztalgia-torta-0",
+     "image": "/img/nosztalgia-dobos-torta.png",
+     "sliceImage": "/img/nosztalgia-dobos-tortaszelet-0.png",
+     "price": "7 600 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 6800 Ft",
+      "16 szelet: kb. 12900 Ft"
+     ]
+    },
+    {
+     "title": "Sacher torta",
+     "slug": "sacher-torta",
+     "image": "/img/sacher-torta.png",
+     "sliceImage": "/img/sacher-tortaszelet-0.png",
+     "price": "7 300 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 5500 Ft",
+      "14 szelet: kb. 10200 Ft"
+     ]
+    },
+    {
+     "title": "Triplacsokoládé torta",
+     "slug": "triplacsokolade-torta",
+     "image": "/img/triplacsoki-uj.png",
+     "sliceImage": "/img/tripla-csokolade-tortaszelet.png",
+     "price": "7 650 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 7300 Ft",
+      "16 szelet: kb. 14200 Ft"
+     ]
+    },
+    {
+     "title": "Eszty torta",
+     "slug": "eszty-torta",
+     "image": "/img/eszty-honlapra-eles-2-0.png",
+     "sliceImage": "/img/eszterhazy-tortaszelet.png",
+     "price": "7 050 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 8500 Ft",
+      "16 szelet: kb. 15500 Ft"
+     ]
+    },
+    {
+     "title": "Oroszkrém torta",
+     "slug": "oroszkrem-torta",
+     "image": "/img/oroszkrem-honlapra.png",
+     "sliceImage": "/img/oroszkrem-tortaszelet-1.png",
+     "price": "6 050 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 6100 Ft",
+      "16 szelet: kb. 12100 Ft"
+     ]
+    },
+    {
+     "title": "Eperkrém torta",
+     "slug": "eperkrem-torta",
+     "image": "/img/tejszines-eperkrem-torta-copy.png",
+     "sliceImage": "/img/tejszines-eperkrem-tortaszelet.png",
+     "price": "6 050 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 5500 Ft",
+      "16 szelet: kb. 11200 Ft"
+     ]
+    },
+    {
+     "title": "Brazil diótorta",
+     "slug": "brazil-diotorta",
+     "image": "/img/brazildio-torta.png",
+     "sliceImage": "/img/brazildio-tortaszelet-2.png",
+     "price": "6 400 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 8300 Ft",
+      "14 szelet: kb. 14100 Ft"
+     ]
+    },
+    {
+     "title": "Roppanós mandulás mokkatorta",
+     "slug": "roppanos-mandulas-mokkatorta",
+     "image": "/img/mandulas-mokka-torta.png",
+     "sliceImage": "/img/mandulas-mokka-tortaszelet-0.png",
+     "price": "8 850 Ft/kg",
+     "sizes": [
+      "10 szelet: kb. 11500 Ft"
+     ]
+    },
+    {
+     "title": "Rumos puncstorta - Csak felnőtteknek!",
+     "slug": "rumos-puncstorta-csak-felnotteknek",
+     "image": "/img/puncs-csokivaljo.png",
+     "sliceImage": "/img/nincstortaszeletkep.png",
+     "price": "5 500 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 6600 Ft"
+     ]
+    },
+    {
+     "title": "Téglalap alakú málnás rizs torta - Csak rendelésre!",
+     "slug": "teglalap-alaku-malnas-rizs-torta-csak-rendelesre",
+     "image": "/img/malnas-rizs-005-0.png",
+     "sliceImage": "/img/malnas-rizses-szelet-1.png",
+     "price": "",
+     "sizes": [
+      "24 szelet: kb. 26700 Ft"
+     ]
+    },
+    {
+     "title": "Téglalap alakú tiramisu torta - Csak rendelésre!",
+     "slug": "uj1-2",
+     "image": "/img/tiramisu-004-0-0.png",
+     "sliceImage": "/img/tiramisu-szelet-1.png",
+     "price": "",
+     "sizes": [
+      "24 szelet: kb. 25300 Ft"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "szeletek",
+   "title": "Szeletek",
+   "intro": [
+    "Szelet süteményeket folyamatosan készítünk, azonban rendelést nem áll módunkban felvenni. Kérjük, tekintsék meg üzletünkben a napi kínálatot!"
+   ],
+   "items": [
+    {
+     "title": "Házi francia szelet",
+     "slug": "hazi-francia-szelet",
+     "image": "/img/hazi-francia-kremes-0.png",
+     "sliceImage": null,
+     "price": "950 Ft/db"
+    },
+    {
+     "title": "Házi sima szelet",
+     "slug": "hazi-sima-szelet",
+     "image": "/img/hazi-sima-kremes-0.png",
+     "sliceImage": null,
+     "price": "690 Ft/db"
+    },
+    {
+     "title": "Áfonyás rigókocka",
+     "slug": "pisztacia-torta-0",
+     "image": "/img/afonyas-kocka.png",
+     "sliceImage": null,
+     "price": "1.100 Ft/db"
+    },
+    {
+     "title": "Málnás rizsszelet",
+     "slug": "malnas-rizsszelet",
+     "image": "/img/malnas-rizses-szelet.png",
+     "sliceImage": null,
+     "price": "1.050 Ft/db"
+    },
+    {
+     "title": "Kókuszos szelet",
+     "slug": "kokuszos-szelet",
+     "image": "/img/kokuszos-szelet-0.png",
+     "sliceImage": null,
+     "price": "690 Ft/db"
+    },
+    {
+     "title": "Tiramisu szelet",
+     "slug": "tiramisu-szelet",
+     "image": "/img/tiramisu-szelet.png",
+     "sliceImage": null,
+     "price": "990 Ft/db"
+    },
+    {
+     "title": "Rumos puncsszelet",
+     "slug": "rumos-puncsszelet",
+     "image": "/img/009.png",
+     "sliceImage": null,
+     "price": "700 Ft/db"
+    },
+    {
+     "title": "Málnás vaníliakocka",
+     "slug": "malnas-vaniliakocka",
+     "image": "/img/malna-kocka.png",
+     "sliceImage": null,
+     "price": "940 Ft/db"
+    },
+    {
+     "title": "Málnás omlett",
+     "slug": "malnas-omlett",
+     "image": "/img/malnas-omlett.png",
+     "sliceImage": null,
+     "price": "1.270 Ft/db"
+    },
+    {
+     "title": "Csokoládétorta szelet",
+     "slug": "csokoladetorta-szelet",
+     "image": "/img/csokolade-tortaszelet-0.png",
+     "sliceImage": null,
+     "price": "1.060 Ft/db"
+    },
+    {
+     "title": "Eszty torta szelet",
+     "slug": "eszty-torta-szelet",
+     "image": "/img/eszterhazy-tortaszelet-0.png",
+     "sliceImage": null,
+     "price": "1.160 Ft/db"
+    },
+    {
+     "title": "Narancsos trüffel szelet",
+     "slug": "narancsos-truffel-szelet",
+     "image": "/img/narancsos-truffel-tortaszelet-1.png",
+     "sliceImage": null,
+     "price": "1.100 Ft/db"
+    },
+    {
+     "title": "Nosztalgia torta szelet",
+     "slug": "nosztalgia-torta-szelet",
+     "image": "/img/nosztalgia-dobos-tortaszelet-1.png",
+     "sliceImage": null,
+     "price": "1.060 Ft/db"
+    },
+    {
+     "title": "Roppanós mandulás mokka szelet",
+     "slug": "mandulas-mokka-torta-0",
+     "image": "/img/mandulas-mokka-tortaszelet-1.png",
+     "sliceImage": null,
+     "price": "1.160 Ft/db"
+    },
+    {
+     "title": "Sacher torta szelet",
+     "slug": "sacher-torta-szelet",
+     "image": "/img/sacher-tortaszelet.png",
+     "sliceImage": null,
+     "price": "990 Ft/db"
+    },
+    {
+     "title": "Málnás csokimousse torta szelet",
+     "slug": "malnas-csokimousse-torta-szelet",
+     "image": "/img/malnas-csoki-mousse2.png",
+     "sliceImage": null,
+     "price": "1.160 Ft/db"
+    },
+    {
+     "title": "Pisztáciás csokimousse szelet",
+     "slug": "pisztacias-csokimousse-szelet",
+     "image": "/img/daubner-08-25-7-1000px-0.png",
+     "sliceImage": null,
+     "price": "1.270 Ft/db"
+    },
+    {
+     "title": "E-80 torta szelet",
+     "slug": "e-80-torta-szelet-keddtol-vasarnapig-9-oratol-0",
+     "image": "/img/e-80-tortaszelet-0.png",
+     "sliceImage": null,
+     "price": "1.160 Ft/db"
+    },
+    {
+     "title": "Málnás túrótorta szelet",
+     "slug": "malnas-turotorta-szelet",
+     "image": "/img/malnas-turo-tortaszelet.png",
+     "sliceImage": null,
+     "price": "1.100 Ft/db"
+    },
+    {
+     "title": "Szedres sarlott torta szelet",
+     "slug": "szedres-sarlott-torta-szelet",
+     "image": "/img/szedres-sarlott-tortaszelet.png",
+     "sliceImage": null,
+     "price": "1.060 Ft/db"
+    },
+    {
+     "title": "Triplacsokoládé torta szelet",
+     "slug": "triplacsokolade-torta-szelet",
+     "image": "/img/tripla-csokolade-tortaszelet-1.png",
+     "sliceImage": null,
+     "price": "1.160 Ft/db"
+    },
+    {
+     "title": "Eperkrém torta szelet",
+     "slug": "tejszines-eperkrem-0",
+     "image": "/img/tejszines-eperkrem-tortaszelet-1.png",
+     "sliceImage": null,
+     "price": "940 Ft/db"
+    },
+    {
+     "title": "Brazildió torta szelet",
+     "slug": "brazildio-torta-szelet-keddtol-vasarnapig-9-oratol-0",
+     "image": "/img/brazildio-tortaszelet-1.png",
+     "sliceImage": null,
+     "price": "1.100 Ft/db"
+    },
+    {
+     "title": "Oroszkrém torta szelet",
+     "slug": "oroszkrem-torta-szelet",
+     "image": "/img/oroszkrem-tortaszelet.png",
+     "sliceImage": null,
+     "price": "940 Ft/db"
+    },
+    {
+     "title": "Madártej torta szelet",
+     "slug": "madartej-torta-szelet",
+     "image": "/img/madartej-tortaszelet.png",
+     "sliceImage": null,
+     "price": "1.050 Ft/db"
+    },
+    {
+     "title": "Málnás madártej torta szelet",
+     "slug": "malnas-madartej-torta-szelet",
+     "image": "/img/malnas-madartej-masolata.png",
+     "sliceImage": null,
+     "price": "1.100 Ft/db"
+    },
+    {
+     "title": "Gesztenye püré",
+     "slug": "gesztenye-pure",
+     "image": "/img/gesztenyepure.png",
+     "sliceImage": null,
+     "price": "1.200 Ft/db"
+    },
+    {
+     "title": "Madártej -tálkás",
+     "slug": "madartej-0",
+     "image": "/img/24.png",
+     "sliceImage": null,
+     "price": "1.450 Ft/db"
+    },
+    {
+     "title": "Somlói galuska",
+     "slug": "somloi-galuska",
+     "image": "/img/somloigaluska-0.png",
+     "sliceImage": null,
+     "price": "1.600 Ft/db"
+    }
+   ]
+  },
+  {
+   "key": "parfetortak",
+   "title": "Parfétorták",
+   "intro": [
+    "Parfétortákat folyamatosan készítünk, azonban rendelést nem áll módunkban felvenni a karácsonyi időszakban. Napi kínálatunkról kérjük, tájékozódjanak személyesen üzletünkben!",
+    "Parfétortáinkat hőtárolós dobozban tudják szállítani, max. 3 órán keresztül. Papírba csomagolva is szállítható maximum 30 percig, időjárástól függően. A parfétorták mélyhűtőben -18 és -25 °C között tárolandók. Fogyasztása 4 héten belül ajánlott, idővel élvezeti értéke csökkenhet, mivel a hűtő illatát átveheti a tejszínhab. Fogyasztás előtt 30 perccel ajánlatos kivenni a mélyhűtőből a könnyebb szeletelhetőség érdekében."
+   ],
+   "items": [
+    {
+     "title": "Hungarocell doboz parfétortákhoz",
+     "slug": "hungarocell-doboz-parfetortakhoz",
+     "image": "/img/dobozos-parfe-masolata.png",
+     "sliceImage": "/img/nincstortaszeletkep.png",
+     "price": "",
+     "sizes": [
+      "10 szelet: kb. 3600 Ft"
+     ]
+    },
+    {
+     "title": "Díszített parfétorta: csoki-eper-sztracsi-grillázs",
+     "slug": "diszitett-parfetorta-csoki-eper-sztracsi-grillazs",
+     "image": "/img/diszitett-kerek-parfetorta-0.png",
+     "sliceImage": "/img/12-0.png",
+     "price": "4 700 Ft/kg",
+     "sizes": [
+      "10 szelet: kb. 10300 Ft",
+      "16 szelet: kb. 14600 Ft",
+      "24 szelet: kb. 23000 Ft"
+     ]
+    },
+    {
+     "title": "Díszített alagút parfé: csoki-eper- sztracsi-grillázs",
+     "slug": "diszitett-alagut-parfe-csoki-eper-sztracsi-grillazs",
+     "image": "/img/diszitett-alagut-parfetorta.png",
+     "sliceImage": "/img/13-0.png",
+     "price": "4 700 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 8000 Ft"
+     ]
+    },
+    {
+     "title": "Málnahabos parfétorta: málna-csoki- vanília-mogyoró",
+     "slug": "malnahabos-parfetorta-0",
+     "image": "/img/rozsaszin-malnas-masolata-0.png",
+     "sliceImage": "/img/malnahabos.png",
+     "price": "4 700 Ft/kg",
+     "sizes": [
+      "10 szelet: kb. 10400 Ft"
+     ]
+    },
+    {
+     "title": "Málnahabos bomba: málna-vanília -alkoholos,csokiöntetes piskóta",
+     "slug": "malnahabos-bomba-malna-vanilia-alkoholoscsokiontetes-piskota",
+     "image": "/img/malnahabos-bomba-parfetorta-masolata.png",
+     "sliceImage": "/img/malnahabos-parfe-0.png",
+     "price": "4 400 Ft/kg",
+     "sizes": [
+      "6 szelet: kb. 5800 Ft"
+     ]
+    },
+    {
+     "title": "Csokihabos parfétorta: csoki-vanília-grillázs",
+     "slug": "csokihabos-parfetorta-csoki-vanilia-grillazs",
+     "image": "/img/csokihabos-kerek-parfetorta-0.png",
+     "sliceImage": "/img/dau-06-16-13-350px.png",
+     "price": "4 550 Ft/kg",
+     "sizes": [
+      "10 szelet: kb. 9600 Ft"
+     ]
+    },
+    {
+     "title": "Sima szív parfétorta: csoki-eper-vanília",
+     "slug": "sima-sziv-parfetorta-csoki-eper-vanilia",
+     "image": "/img/sima-sziv-parfetorta-0.png",
+     "sliceImage": "/img/6-0.png",
+     "price": "4 550 Ft/kg",
+     "sizes": [
+      "10 szelet: kb. 9100 Ft"
+     ]
+    },
+    {
+     "title": "Tiramisu bomba: csoki-tiramisu",
+     "slug": "tiramisu-bomba-csoki-tiramisu",
+     "image": "/img/tiramisu-bomba-parfetorta-1.png",
+     "sliceImage": "/img/9-0.png",
+     "price": "4 450 Ft/kg",
+     "sizes": [
+      "6 szelet: kb. 5800 Ft"
+     ]
+    },
+    {
+     "title": "Pisztáciás parfétorta: pisztácia-eper-csoki-vanília",
+     "slug": "pisztacias-parfetorta-pisztacia-eper-csoki-vanilia",
+     "image": "/img/pisztacias-kerek-parfetorta-1.png",
+     "sliceImage": "/img/pisztacias-parfe-torta-szelet.png",
+     "price": "4 700 Ft/kg",
+     "sizes": [
+      "10 szelet: kb. 10200 Ft"
+     ]
+    },
+    {
+     "title": "Sima parfétorta: csoki-eper-sztracsi",
+     "slug": "sima-parfetorta-csoki-eper-sztracsi",
+     "image": "/img/sima-parfetorta.png",
+     "sliceImage": "/img/10-0.png",
+     "price": "4 550 Ft/kg",
+     "sizes": [
+      "6 szelet: kb. 5900 Ft",
+      "8 szelet: kb. 7800 Ft"
+     ]
+    },
+    {
+     "title": "Málnaszemes parfétorta: csoki-málna",
+     "slug": "w-22",
+     "image": "/img/malna-csoki-nagyobb.png",
+     "sliceImage": "/img/malnaszemes-epres.png",
+     "price": "4 550 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 8200 Ft",
+      "12 szelet: kb. 10500 Ft"
+     ]
+    },
+    {
+     "title": "Málnaszemes parfétorta: vanília-málna",
+     "slug": "w-10",
+     "image": "/img/malna-vanilia-utolso.png",
+     "sliceImage": "/img/malnaszemes-vanilias.png",
+     "price": "4 550 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 8200 Ft",
+      "12 szelet: kb. 10500 Ft"
+     ]
+    },
+    {
+     "title": "Triplacsokis parfétorta: fehér-tej-étcsokoládé",
+     "slug": "triplacsokis-parfetorta-feher-tej-etcsokolade",
+     "image": "/img/lesitett-tripla.png",
+     "sliceImage": "/img/triplacsoki-0.png",
+     "price": "4 550 Ft/kg",
+     "sizes": [
+      "8 szelet: kb. 7800 Ft"
+     ]
+    },
+    {
+     "title": "Csokidíszes parfétorta: csoki-vanília-málna",
+     "slug": "csokidiszes-parfetorta-csoki-vanilia-malna",
+     "image": "/img/csokirozsas-kerek-parfetorta-0.png",
+     "sliceImage": "/img/dau-06-16-3-350px.png",
+     "price": "4 600 Ft/kg",
+     "sizes": [
+      "10 szelet: kb. 10200 Ft"
+     ]
+    },
+    {
+     "title": "Mangós bomba: mangó-eper-grillázs",
+     "slug": "mangos-bomba-mango-eper-grillazs",
+     "image": "/img/mango-bomba2-0.png",
+     "sliceImage": "/img/nincstortaszeletkep.png",
+     "price": "4 700 Ft/kg",
+     "sizes": [
+      "6 szelet: kb. 7100 Ft"
+     ]
+    },
+    {
+     "title": "Narancsos trüffel parfétorta: csoki-kandírozott narancshéj",
+     "slug": "narancsos-truffel-parfetorta-csoki-kandirozott-narancshej",
+     "image": "/img/narancsos-truffel-kerek-parfetorta-0.png",
+     "sliceImage": "/img/11-0.png",
+     "price": "4 400 Ft/kg",
+     "sizes": [
+      "6 szelet: kb. 6200 Ft"
+     ]
+    },
+    {
+     "title": "Parfé bomba: csokoládé-eper",
+     "slug": "parfe-bomba-csokolade-eper",
+     "image": "/img/rozsaszin-makaronos-0-masolata.png",
+     "sliceImage": "/img/4-1.png",
+     "price": "4 450 Ft/kg",
+     "sizes": [
+      "4 szelet: kb. 3600 Ft"
+     ]
+    },
+    {
+     "title": "Sacher parfétorta: csoki parfé-piskóta-barackdzsem",
+     "slug": "sacher-parfetorta-csoki-parfe-piskota-barackdzsem",
+     "image": "/img/sacher-kerek-parfetorta.png",
+     "sliceImage": "/img/sacher-parfe-0.png",
+     "price": "4 450 Ft/kg",
+     "sizes": [
+      "6 szelet: kb. 5400 Ft"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "talkas-parfek",
+   "title": "Tálkás parfék",
+   "intro": [
+    "Tálkás parfékat folyamatosan készítünk, azonban rendelést nem áll módunkban felvenni. Kérjük, tekintsék meg üzletünkben a napi kínálatot!",
+    "Mélyhűtőben -18 és -25 °C között tárolandók. Fogyasztás előtt fél órával ajánlatos kivenni a mélyhűtőből.\nTálkás parfé súlya 400 g, kis poharas parfé súlya 200 g, nagy poharas parfé súlya 400 g."
+   ],
+   "items": [
+    {
+     "title": "Grillázs tálkás parfé",
+     "image": "/img/dau-1879-350px.png",
+     "sliceImage": null,
+     "price": "1.800 Ft/db"
+    },
+    {
+     "title": "Sztracsatella tálkás parfé",
+     "image": "/img/8.png",
+     "sliceImage": null,
+     "price": "1.800 Ft/db"
+    },
+    {
+     "title": "Csokoládé tálkás parfé",
+     "image": "/img/dau-1883-350px.png",
+     "sliceImage": null,
+     "price": "1.800 Ft/db"
+    },
+    {
+     "title": "Vanília tálkás parfé",
+     "image": "/img/dau-1896-350px-0.png",
+     "sliceImage": null,
+     "price": "1.900 Ft/db"
+    },
+    {
+     "title": "Eper tálkás parfé",
+     "image": "/img/eper-talka.png",
+     "sliceImage": null,
+     "price": "1.800 Ft/db"
+    },
+    {
+     "title": "Mák tálkás parfé",
+     "image": "/img/dau-1891-350px.png",
+     "sliceImage": null,
+     "price": "1.800 Ft/db"
+    },
+    {
+     "title": "Málna tálkás parfé",
+     "image": "/img/dau-2040-350px-0.png",
+     "sliceImage": null,
+     "price": "2.050 Ft/db"
+    },
+    {
+     "title": "Mogyoró tálkás parfé",
+     "image": "/img/talkas-parfe-1.png",
+     "sliceImage": null,
+     "price": "2.050 Ft/db"
+    },
+    {
+     "title": "Tejszínes mandula tálkás parfé",
+     "image": "/img/9.png",
+     "sliceImage": null,
+     "price": "1.800 Ft/db"
+    },
+    {
+     "title": "Citrom tálkás parfé",
+     "image": "/img/dau-1907-350px.png",
+     "sliceImage": null,
+     "price": "1.800 Ft/db"
+    },
+    {
+     "title": "Kávé tálkás parfé",
+     "image": "/img/3.png",
+     "sliceImage": null,
+     "price": "1.800 Ft/db"
+    },
+    {
+     "title": "Sárgabarack tálkás parfé",
+     "image": "/img/dau-1901-350px.png",
+     "sliceImage": null,
+     "price": "1.800 Ft/db"
+    },
+    {
+     "title": "Tiramisu tálkás parfé",
+     "image": "/img/6.png",
+     "sliceImage": null,
+     "price": "1.900 Ft/db"
+    },
+    {
+     "title": "Eper sorbet tálkás parfé",
+     "image": "/img/eper-talka-1.png",
+     "sliceImage": null,
+     "price": "1.900 Ft/db"
+    },
+    {
+     "title": "Rizs baracklekvárral tálkás parfé",
+     "image": "/img/talka2-0.png",
+     "sliceImage": null,
+     "price": "1.900 Ft/db"
+    },
+    {
+     "title": "Sacher tálkás parfé",
+     "image": "/img/4-mod-1.png",
+     "sliceImage": null,
+     "price": "1.900 Ft/db"
+    },
+    {
+     "title": "Somlói tálkás parfé",
+     "image": "/img/7.png",
+     "sliceImage": null,
+     "price": "1.900 Ft/db"
+    },
+    {
+     "title": "Narancsos trüffel tálkás parfé",
+     "image": "/img/dau-1942-350px.png",
+     "sliceImage": null,
+     "price": "1.900 Ft/db"
+    },
+    {
+     "title": "Puncs tálkás parfé",
+     "image": "/img/4-2.png",
+     "sliceImage": null,
+     "price": "1.800 Ft/db"
+    },
+    {
+     "title": "Pisztácia tálkás parfé",
+     "image": "/img/dau-1914-350px-0.png",
+     "sliceImage": null,
+     "price": "2.050 Ft/db"
+    },
+    {
+     "title": "Csoki-pisztácia tálkás parfé",
+     "image": "/img/5.png",
+     "sliceImage": null,
+     "price": "1.900 Ft/db"
+    },
+    {
+     "title": "Madártej tálkás parfé",
+     "image": "/img/madartej.png",
+     "sliceImage": null,
+     "price": "1.900 Ft/db"
+    },
+    {
+     "title": "Mangó-málna-vanília tálkás parfé",
+     "image": "/img/maracuja-van-eper-masolata.png",
+     "sliceImage": null,
+     "price": "2.000 Ft/db"
+    },
+    {
+     "title": "Sárgabarack-citrom-eper tálkás parfé",
+     "image": "/img/dau-1971-350px.png",
+     "sliceImage": null,
+     "price": "2.000 Ft/db"
+    },
+    {
+     "title": "Csokoládé-eper-vanília tálkás parfé",
+     "image": "/img/dau-1983-350px-0.png",
+     "sliceImage": null,
+     "price": "2.000 Ft/db"
+    },
+    {
+     "title": "Gesztenye tálkás parfé meggyel",
+     "image": "/img/daubner-2020-06-27-32.png",
+     "sliceImage": null,
+     "price": "1.900 Ft/db"
+    },
+    {
+     "title": "Grillázs-sztracsatella-málna tálkás parfé",
+     "image": "/img/dau-1976-350px-0.png",
+     "sliceImage": null,
+     "price": "2.000 Ft/db"
+    },
+    {
+     "title": "Triplacsokoládé tálkás parfé",
+     "image": "/img/daubner-2020-06-27-15.png",
+     "sliceImage": null,
+     "price": "2.000 Ft/db"
+    },
+    {
+     "title": "Mangó tálkás parfé",
+     "image": "/img/daubner-2020-06-27-33.png",
+     "sliceImage": null,
+     "price": "1.900 Ft/db"
+    },
+    {
+     "title": "Kis poharas mangó parfé",
+     "image": "/img/mango2-0.png",
+     "sliceImage": null,
+     "price": "1.100 Ft/db"
+    },
+    {
+     "title": "Nagy poharas: csoki-eper-sztracsi-grillázs",
+     "image": "/img/csoki-eper-sztracsi-grillazs.png",
+     "sliceImage": null,
+     "price": "2.100 Ft/db"
+    },
+    {
+     "title": "Nagy poharas: csoki-málna-vanília-mogyoró",
+     "image": "/img/daubner-2020-06-27-28-0.png",
+     "sliceImage": null,
+     "price": "2.100 Ft/db"
+    },
+    {
+     "title": "Nagy poharas: pisztácia-eper-vanília-csoki",
+     "image": "/img/daubner-2020-06-27-26.png",
+     "sliceImage": null,
+     "price": "2.100 Ft/db"
+    },
+    {
+     "title": "Poharas csokoládé-eper parfé",
+     "image": "/img/p-csoki-eper.png",
+     "sliceImage": null,
+     "price": "1.100 Ft/db"
+    },
+    {
+     "title": "Poharas csokoládé-eper-vanília",
+     "image": "/img/eper-csoki-vanilia-masolata.png",
+     "sliceImage": null,
+     "price": "1.100 Ft/db"
+    },
+    {
+     "title": "Poharas csokoládé-málna parfé",
+     "image": "/img/csoki-malna.png",
+     "sliceImage": null,
+     "price": "1.100 Ft/db"
+    },
+    {
+     "title": "Poharas csokoládé-pisztácia parfé",
+     "image": "/img/pisztacia-csoki-0.png",
+     "sliceImage": null,
+     "price": "1.100 Ft/db"
+    },
+    {
+     "title": "Poharas csokoládé-vanília parfé",
+     "image": "/img/csoki-vanilia.png",
+     "sliceImage": null,
+     "price": "1.100 Ft/db"
+    },
+    {
+     "title": "Poharas kávé-vanília parfé",
+     "image": "/img/kave-vanilia2.png",
+     "sliceImage": null,
+     "price": "1.100 Ft/db"
+    },
+    {
+     "title": "Poharas triplacsokoládé parfé",
+     "image": "/img/triplacsokolade.png",
+     "sliceImage": null,
+     "price": "1.100 Ft/db"
+    },
+    {
+     "title": "Poharas vanília-málna parfé",
+     "image": "/img/vanilia-malna2.png",
+     "sliceImage": null,
+     "price": "1.050 Ft/db"
+    }
+   ]
+  },
+  {
+   "key": "sos-sutodei-termekek",
+   "title": "Sós sütödei termékek",
+   "intro": [
+    "Napi kínálatunkról kérjük, tájékozódjanak személyesen üzletünkben!\nAz ünnepi rendelési feltételekről az alábbi linkre kattintva tájékozódhat: [Ünnepi rendelés felvétel](/unnepi-rendeles)"
+   ],
+   "items": [
+    {
+     "title": "Sajtos pogácsa",
+     "slug": "sajtos-pogacsa",
+     "image": "/img/apro-sajtos-pogacsa-0.png",
+     "sliceImage": null,
+     "price": "5 100 Ft/kg"
+    },
+    {
+     "title": "Kis gouda sajtos pogácsa",
+     "slug": "kis-gouda-sajtos-pogacsa",
+     "image": "/img/sajtos-pogacsa.png",
+     "sliceImage": null,
+     "price": "5 800 Ft/kg"
+    },
+    {
+     "title": "Juhtúrós kis pogácsa napraforgómaggal",
+     "slug": "juhturos-kis-pogacsa-napraforgomaggal-0",
+     "image": "/img/daubner-2021-02-06-62.png",
+     "sliceImage": null,
+     "price": "5 600 Ft/kg"
+    },
+    {
+     "title": "Sajtos roló",
+     "slug": "sajtos-rolo",
+     "image": "/img/sajtos-rolo.png",
+     "sliceImage": null,
+     "price": "8 000 Ft/kg"
+    },
+    {
+     "title": "Tepertős korong",
+     "slug": "tepertos-pogacsa-0",
+     "image": "/img/pogacsa.png",
+     "sliceImage": null,
+     "price": "4 400 Ft/kg"
+    },
+    {
+     "title": "Burgonyás nagy pogácsa",
+     "slug": "burgonyas-nagy-pogacsa",
+     "image": "/img/burgonyas-pogacsa.png",
+     "sliceImage": null,
+     "price": "4 900 Ft/kg"
+    },
+    {
+     "title": "Tökmagos nagy pogácsa",
+     "slug": "tokmagos-nagy-pogacsa",
+     "image": "/img/tokmagos-pogacsa.png",
+     "sliceImage": null,
+     "price": "5 000 Ft/kg"
+    },
+    {
+     "title": "Házmester stangli",
+     "slug": "hazmester-stangli",
+     "image": "/img/hazmester-stangli.png",
+     "sliceImage": null,
+     "price": "4 600 Ft/kg"
+    },
+    {
+     "title": "Kapros-túrós burekász",
+     "slug": "kapros-turos-burekasz",
+     "image": "/img/kapros-burekasz.png",
+     "sliceImage": null,
+     "price": "5 900 Ft/kg"
+    },
+    {
+     "title": "Sajtos masni",
+     "slug": "sajtos-masni",
+     "image": "/img/masni2-0jo-0.png",
+     "sliceImage": null,
+     "price": "5 900 Ft/kg"
+    },
+    {
+     "title": "Szilvás papucs",
+     "slug": "szilvas-papucs",
+     "image": "/img/szilvas-papucs-0.png",
+     "sliceImage": null,
+     "price": "5 000 Ft/kg"
+    },
+    {
+     "title": "Sós sütemények díszcsomagolásban",
+     "slug": "sos-sutemenyek-diszcsomagolasban-0",
+     "image": "/img/11-es-0.png",
+     "sliceImage": null,
+     "price": ""
+    }
+   ]
+  },
+  {
+   "key": "edes-sutodei-termekek",
+   "title": "Édes sütödei termékek",
+   "intro": [
+    "Napi kínálatunkról kérjük, tájékozódjanak személyesen üzletünkben!\nAz ünnepi rendelési feltételekről az alábbi linkre kattintva tájékozódhat: [Ünnepi rendelés felvétel](/unnepi-rendeles)"
+   ],
+   "items": [
+    {
+     "title": "Diós mazsolás tekercs",
+     "slug": "dios-mazsolas-tekercs",
+     "image": "/img/bejgli1-0.png",
+     "sliceImage": null,
+     "price": "3 650 Ft/db"
+    },
+    {
+     "title": "Diópürés tekercs",
+     "slug": "diopures-tekercs",
+     "image": "/img/diopures-bejgli-0.png",
+     "sliceImage": null,
+     "price": "3 650 Ft/db"
+    },
+    {
+     "title": "Mákos mazsolás tekercs",
+     "slug": "makos-mazsolas-tekercs",
+     "image": "/img/bejgli1a-0.png",
+     "sliceImage": null,
+     "price": "3 550 Ft/db"
+    },
+    {
+     "title": "Mákpürés tekercs",
+     "slug": "makpures-tekercs",
+     "image": "/img/makpures-tekercs.png",
+     "sliceImage": null,
+     "price": "3 550 Ft/db"
+    },
+    {
+     "title": "Szilvás mandulás tekercs",
+     "slug": "szilvas-mandulas-tekercs",
+     "image": "/img/szilvas-mandulas-vegleges.png",
+     "sliceImage": null,
+     "price": "3 650 Ft/db"
+    },
+    {
+     "title": "Gesztenyés-narancsos tekercs",
+     "slug": "gesztenyes-narancsos-tekercs",
+     "image": "/img/gesztenyes-tekercs2.png",
+     "sliceImage": null,
+     "price": "3 850 Ft/db"
+    },
+    {
+     "title": "Marcipános-narancsos tekercs",
+     "slug": "marcipanos-narancsos-tekercs",
+     "image": "/img/marcipan-narancsos-honlapra-2-0.png",
+     "sliceImage": null,
+     "price": "3 850 Ft/db"
+    },
+    {
+     "title": "Zserbó tekercs",
+     "slug": "zserbo-tekercs",
+     "image": "/img/suti2.png",
+     "sliceImage": null,
+     "price": "5 000 Ft/db"
+    },
+    {
+     "title": "Diós puszedli dobozban kb. 50 dkg",
+     "slug": "dios-puszedli-dobozban-kb-50-dkg",
+     "image": "/img/dios-puszedli-moszis-dobozban-0.png",
+     "sliceImage": null,
+     "price": "3 200 Ft/db"
+    },
+    {
+     "title": "Puszedlik dobozban kb. 70 dkg",
+     "slug": "puszedlik-dobozban-kb-70-dkg",
+     "image": "/img/vegyes-puszedli-teglalap-dobozban-sotetebb-0.png",
+     "sliceImage": null,
+     "price": "5 700 Ft/db"
+    },
+    {
+     "title": "Diós puszedli",
+     "slug": "dios-puszedli",
+     "image": "/img/dios-puszedli.png",
+     "sliceImage": null,
+     "price": ""
+    },
+    {
+     "title": "Mandulás puszedli",
+     "slug": "mandulas-puszedli",
+     "image": "/img/mandulas-puszedli.png",
+     "sliceImage": null,
+     "price": ""
+    },
+    {
+     "title": "Meggyes pite",
+     "slug": "meggyes-pite",
+     "image": "/img/meggyes-pite.png",
+     "sliceImage": null,
+     "price": "890 Ft/db"
+    },
+    {
+     "title": "Túrós vagy meggyes rudacska",
+     "slug": "turos-vagy-meggyes-rudacska",
+     "image": "/img/mini-turos-retes1-0.png",
+     "sliceImage": null,
+     "price": ""
+    },
+    {
+     "title": "Diós kifli",
+     "slug": "dios-kifli",
+     "image": "/img/pozsonyi-kifli.png",
+     "sliceImage": null,
+     "price": "840 Ft/db"
+    },
+    {
+     "title": "Gesztenyés narancsos kifli",
+     "slug": "gesztenyes-narancsos-kifli",
+     "image": "/img/pozsonyi-kifli-makos-0.png",
+     "sliceImage": null,
+     "price": "840 Ft/db"
+    },
+    {
+     "title": "Mákos kifli",
+     "slug": "makos-kifli",
+     "image": "/img/fernandel.png",
+     "sliceImage": null,
+     "price": "800 Ft/db"
+    },
+    {
+     "title": "Mini csokis gyümölcskenyér",
+     "slug": "mini-csokis-gyumolcskenyer",
+     "image": "/img/3dbmini-gyumolcskenyer3-0.png",
+     "sliceImage": null,
+     "price": "690 Ft/db"
+    },
+    {
+     "title": "Mandulás puszedli díszcsomagolásban",
+     "slug": "mandulas-puszedli-diszcsomagolasban-0",
+     "image": "/img/12-es-0.png",
+     "sliceImage": null,
+     "price": ""
+    }
+   ]
+  },
+  {
+   "key": "diszdobozos-edessegek",
+   "title": "Díszdobozos édességek",
+   "intro": [
+    "Napi kínálatunkról kérjük, tájékozódjanak személyesen üzletünkben!\nAz ünnepi rendelési feltételekről az alábbi linkre kattintva tájékozódhat: [Ünnepi rendelés felvétel](/unnepi-rendeles)"
+   ],
+   "items": [
+    {
+     "title": "Szaloncukor henger alakú dobozban",
+     "slug": "szaloncukor-henger-alaku-dobozban-0",
+     "image": "/img/szaloncukor-henger.png",
+     "sliceImage": null,
+     "price": "4 500 Ft/db"
+    },
+    {
+     "title": "Szaloncukor dobozban",
+     "slug": "nagy-csokolade-csizma-bonbonokkal-0",
+     "image": "/img/dobozos-szaloncukor-honlapra-vegleges.png",
+     "sliceImage": null,
+     "price": "6 900 Ft/db"
+    },
+    {
+     "title": "Szaloncukor válogatás celofánban",
+     "slug": "szaloncukor-valogatas-celofanban-izek-es-arak-megtekintesehez-kattintson-kepre-0",
+     "image": "/img/szaloncukor-celofano-honlara.png",
+     "sliceImage": null,
+     "price": "7 750 Ft/db"
+    },
+    {
+     "title": "Habkarika kis dobozban",
+     "slug": "habkarika-kis-dobozban",
+     "image": "/img/habkaika-kis-dobozban-2.png",
+     "sliceImage": null,
+     "price": "1 500 Ft/db"
+    },
+    {
+     "title": "Habkarika nagy dobozban",
+     "slug": "habkarika-nagy-dobozban",
+     "image": "/img/habkarika-dobozban.png",
+     "sliceImage": null,
+     "price": "2 500 Ft/db"
+    },
+    {
+     "title": "Florentin dobozban, kb. 50 dkg",
+     "slug": "kis-csokolade-csizma-bonbonokkal-1",
+     "image": "/img/50-dkg-florentin-dobozban-0.png",
+     "sliceImage": null,
+     "price": "5 000 Ft/db"
+    },
+    {
+     "title": "Moszkauer dobozban, kb. 50 dkg",
+     "slug": "moszkauer-dobozban-kb-50-dkg-0",
+     "image": "/img/50-dkg-moszi-dobozban-1.png",
+     "sliceImage": null,
+     "price": "5 000 Ft/db"
+    },
+    {
+     "title": "Kókuszcsók dobozban, kb. 50 dkg",
+     "slug": "kokuszcsok-dobozban-kb-50-dkg",
+     "image": "/img/kokuszcsok-dobozban-0-0-0.png",
+     "sliceImage": null,
+     "price": "3 500 Ft/db"
+    },
+    {
+     "title": "Moszkauer, florentin dobozban kb. 60 dkg",
+     "slug": "moszkauer-florentin-dobozban-kb-60-dkg-0",
+     "image": "/img/moszi-florentin-kerek-doboz-nagyobb.png",
+     "sliceImage": null,
+     "price": "8 100 Ft/db"
+    },
+    {
+     "title": "Kerek dobozos makaron",
+     "slug": "kerek-dobozos-makaron-1",
+     "image": "/img/kerek-dobozos-makaron-0-0.png",
+     "sliceImage": null,
+     "price": "3 900 Ft/db"
+    },
+    {
+     "title": "Puszedlik dobozban kb. 70 dkg",
+     "slug": "puszedlik-dobozban-kb-70-dkg-0",
+     "image": "/img/vegyes-puszedli-teglalap-dobozban-sotetebb.png",
+     "sliceImage": null,
+     "price": "5 700 Ft/db"
+    },
+    {
+     "title": "Diós puszedli dobozban kb. 50 dkg",
+     "slug": "puszedlik-dobozban-0",
+     "image": "/img/dios-puszedli-moszis-dobozban.png",
+     "sliceImage": null,
+     "price": "3 200 Ft/db"
+    },
+    {
+     "title": "Édestea sütemény dobozos",
+     "slug": "edestea-sutemeny-dobozos",
+     "image": "/img/destea.png",
+     "sliceImage": null,
+     "price": "5 900 Ft/db"
+    },
+    {
+     "title": "Vaníliás néró dobozban kb. 35 dkg",
+     "slug": "vanilias-nero-dobozban-kb-35-dkg",
+     "image": "/img/vanilias-nero.png",
+     "sliceImage": null,
+     "price": "3 750 Ft/db"
+    },
+    {
+     "title": "Marcipános kocka dobozban kb. 50 dkg",
+     "slug": "kis-dobozos-makaron-diszcsomagolasban-1",
+     "image": "/img/marcipanos-kocka-ami-a-honlapra-kell-photoshop-masolata-0.png",
+     "sliceImage": null,
+     "price": "3 650 Ft/db"
+    },
+    {
+     "title": "Pisztáciás tallér celofán zacskóban kb. 25 dkg",
+     "slug": "bonbon-csokolade-kagyloban-0",
+     "image": "/img/pisztacias-taller-celofanban-25-dkg-0.png",
+     "sliceImage": null,
+     "price": "3 250 Ft/db"
+    },
+    {
+     "title": "Florentin celofán zacskóban kb. 25 dkg",
+     "slug": "florentin-celofan-zacskoban-kb-25-dkg-0",
+     "image": "/img/florentin-25-dkg-honlapra-0.png",
+     "sliceImage": null,
+     "price": "2 500 Ft/db"
+    },
+    {
+     "title": "Moszkauer celofán zacskóban kb. 25 dkg",
+     "slug": "moszkauer-celofan-zacskoban-kb-25-dkg-0",
+     "image": "/img/moszkauer-honalpra-25-dkg-0.png",
+     "sliceImage": null,
+     "price": "2 500 Ft/db"
+    },
+    {
+     "title": "Kakaós mogyorókrém cukros",
+     "slug": "kakaos-mogyorokrem-cukros",
+     "image": "/img/mogyorokremcukros-350g-masolata2-1-0.png",
+     "sliceImage": null,
+     "price": "2 090 Ft/db"
+    },
+    {
+     "title": "Kakaós mogyorókrém édesítőszerrel",
+     "slug": "kakaos-mogyorokrem-edesitoszerrel",
+     "image": "/img/mogyorokrem2-0-edesitos-0.png",
+     "sliceImage": null,
+     "price": "2 200 Ft/db"
+    }
+   ]
+  }
+ ],
+ "products": {
+  "pisztacias-csokimousse-torta": {
+   "slug": "pisztacias-csokimousse-torta",
+   "title": "Pisztáciás csokimousse-torta",
+   "category": "tortak",
+   "image": "/img/pisztacias-csoki-mousse4-0.png",
+   "sliceImage": "/img/daubner-08-25-7-1000px.png",
+   "price": "9.050 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "7.200 Ft"
+    },
+    {
+     "slices": "14",
+     "price": "13.600 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 12-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Pisztáciás és csokoládés moussekrém málnaréteggel, marcipánnal, csokoládés piskóta lapok közé töltve.",
+    "Élvezeti értéke a vásárlás napján ideális!",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 14 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Tortáink csak egészben rendelhetőek!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "malnas-csokimousse-torta": {
+   "slug": "malnas-csokimousse-torta",
+   "title": "Málnás csokimousse-torta",
+   "category": "tortak",
+   "image": "/img/malnas-csoki-mousse-masolata11.png",
+   "sliceImage": "/img/daubner-2021-02-06-60-1000px-0.png",
+   "price": "8.650 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "6.900 Ft"
+    },
+    {
+     "slices": "14",
+     "price": "13.000 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 12-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Málnás és csokoládés moussekrém, csokoládés piskótalapok közé töltve.",
+    "Élvezeti értéke a vásárlás napján ideális!",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 14 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Tortáink csak egészben rendelhetőek!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "madartej-torta": {
+   "slug": "madartej-torta",
+   "title": "Madártej torta",
+   "category": "tortak",
+   "image": "/img/madartej-torta.png",
+   "sliceImage": "/img/madartej-tortaszelet-0.png",
+   "price": "7.950 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "6.000 Ft"
+    },
+    {
+     "slices": "12",
+     "price": "11.100 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 12-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Könnyű vaníliás krém kardinális lapokba töltve.",
+    "Élvezeti értéke a vásárlás napján ideális!",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 12 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "ujdonsag-malnas-madartej-torta-0": {
+   "slug": "ujdonsag-malnas-madartej-torta-0",
+   "title": "Málnás madártej torta",
+   "category": "tortak",
+   "image": "/img/malnas-madartejjo.png",
+   "sliceImage": "/img/daubner-2021-05-28-6-1000px-0.png",
+   "price": "8.150 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "7.300 Ft"
+    },
+    {
+     "slices": "12",
+     "price": "13.900 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 11-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 11-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 11-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 11-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 12-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Könnyű vaníliás krém, málnabetéttel, kardinális lapokba töltve.",
+    "Élvezeti értéke a vásárlás napján ideális!",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 11 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 12 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "e-80-torta": {
+   "slug": "e-80-torta",
+   "title": "E-80 torta",
+   "category": "tortak",
+   "image": "/img/e-80-1-0.png",
+   "sliceImage": "/img/e-80-tortaszelet.png",
+   "price": "8.500 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "6.800 Ft"
+    },
+    {
+     "slices": "16",
+     "price": "12.800 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 12-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Rizsliszttel készült csokoládés piskóta krémmarcipánnal, párizsi krémmel és kávés tejkrémmel. Teteje kakaóporral megszórva.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 16 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "afonyas-rigotorta": {
+   "slug": "afonyas-rigotorta",
+   "title": "Áfonyás rigótorta",
+   "category": "tortak",
+   "image": "/img/afonyas-rigo-torta.png",
+   "sliceImage": "/img/afonyas-rigo-tortaszelet-1-0.png",
+   "price": "7.650 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "6.900 Ft"
+    },
+    {
+     "slices": "16",
+     "price": "14.500 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Csütörtök 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Csokoládés piskóta, tejszínes csokoládékrémmel és áfonyás citromhabbal töltve, teteje áfonyával díszítve.",
+    "Csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 16 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "malnas-turotorta": {
+   "slug": "malnas-turotorta",
+   "title": "Málnás túrótorta",
+   "category": "tortak",
+   "image": "/img/malnas-turo-omlesztett-masolata.png",
+   "sliceImage": "/img/malnas-turo-tortaszelet-0.png",
+   "price": "6.950 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "7.000 Ft"
+    },
+    {
+     "slices": "14",
+     "price": "14.600 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 14-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Hagyományos piskótalapok tejszínes túrókrémmel töltve.\nTeteje málnával díszítve. Jellegzetessége: gyengén édes.",
+    "Szerdán 14 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 14 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "szedres-sarlott-torta": {
+   "slug": "szedres-sarlott-torta",
+   "title": "Szedres sarlott torta",
+   "category": "tortak",
+   "image": "/img/szedres-sarlott-torta.png",
+   "sliceImage": "/img/szedres-sarlott-tortaszelet-0.png",
+   "price": "6.400 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "6.400 Ft"
+    },
+    {
+     "slices": "16",
+     "price": "12.800 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 14-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Kakaós piskóta tejszínes csokoládékrémmel töltve.\nTeteje szederrel kirakva.",
+    "Szerdán 14 órától, csütörtöktől vasárnapig 10 órától készítjük!\nÁltalában azonnal megvásárolható 8 és 16 szeletesben.\nA tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.\nKérjük, rendeljék meg személyesen, telefonon vagy e-mailben!\nElérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "csokoladetorta": {
+   "slug": "csokoladetorta",
+   "title": "Csokoládétorta",
+   "category": "tortak",
+   "image": "/img/csoki-torta-2018.png",
+   "sliceImage": "/img/csokolade-tortaszelet.png",
+   "price": "7.800 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "7.000 Ft"
+    },
+    {
+     "slices": "16",
+     "price": "12.900 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 12-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Kakaós piskóta főzött, teavajas csokoládékrémmel töltve, étcsokoládéval áthúzva.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 16 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "narancsos-truffeltorta": {
+   "slug": "narancsos-truffeltorta",
+   "title": "Narancsos trüffeltorta",
+   "category": "tortak",
+   "image": "/img/narancsos-truffel-2023-0.png",
+   "sliceImage": "/img/narancsos-truffel-tortaszelet-2.png",
+   "price": "7.850 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "5.900 Ft"
+    },
+    {
+     "slices": "16",
+     "price": "11.000 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 12-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző változás: Csokoládés lapok, kandírozott narancshéjjal dúsított csokoládékrémmel és narancszselével töltve, csokoládéreszelékkel panírozva.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 16 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "nosztalgia-torta-0": {
+   "slug": "nosztalgia-torta-0",
+   "title": "Nosztalgia torta",
+   "category": "tortak",
+   "image": "/img/nosztalgia-dobos-torta.png",
+   "sliceImage": "/img/nosztalgia-dobos-tortaszelet-0.png",
+   "price": "7.600 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "6.800 Ft"
+    },
+    {
+     "slices": "16",
+     "price": "12.900 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 12-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Nosztalgia lapok, teavajjal kikevert főzött csokoládékrémmel töltve. Teteje dobos cukorral áthúzva, piskótamorzsával körbeszórva.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 16 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "sacher-torta": {
+   "slug": "sacher-torta",
+   "title": "Sacher torta",
+   "category": "tortak",
+   "image": "/img/sacher-torta.png",
+   "sliceImage": "/img/sacher-tortaszelet-0.png",
+   "price": "7.300 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "5.500 Ft"
+    },
+    {
+     "slices": "14",
+     "price": "10.200 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 12-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Sacher piskóta, saját főzésű kajszibarackdzsemmel dúsan összetöltve, csokoládéval áthúzva.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 14 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "triplacsokolade-torta": {
+   "slug": "triplacsokolade-torta",
+   "title": "Triplacsokoládé torta",
+   "category": "tortak",
+   "image": "/img/triplacsoki-uj.png",
+   "sliceImage": "/img/tripla-csokolade-tortaszelet.png",
+   "price": "7.650 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "7.300 Ft"
+    },
+    {
+     "slices": "16",
+     "price": "14.200 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 12-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Háromféle csokoládéval (fehér-, tej- és étcsokoládéval) készült tejszínes torta.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 16 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "eszty-torta": {
+   "slug": "eszty-torta",
+   "title": "Eszty torta",
+   "category": "tortak",
+   "image": "/img/eszty-honlapra-eles-2-0.png",
+   "sliceImage": "/img/eszterhazy-tortaszelet.png",
+   "price": "7.050 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "8.500 Ft"
+    },
+    {
+     "slices": "16",
+     "price": "15.500 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 12-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Diós lap, diós tejhabkrémmel összetöltve. Teteje fondánnal áthúzva, oldalán dióval panírozva.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 16 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "oroszkrem-torta": {
+   "slug": "oroszkrem-torta",
+   "title": "Oroszkrém torta",
+   "category": "tortak",
+   "image": "/img/oroszkrem-honlapra.png",
+   "sliceImage": "/img/oroszkrem-tortaszelet-1.png",
+   "price": "6.050 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "6.100 Ft"
+    },
+    {
+     "slices": "16",
+     "price": "12.100 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 12-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Hagyományos piskóta, tejszínes vaníliakrémmel töltve, rummal, naranccsal, aranymazsolával dúsítva. Teteje tejszínhabbal díszítve. Jellegzetessége: közepesen édes.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 16 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "hazi-francia-szelet": {
+   "slug": "hazi-francia-szelet",
+   "title": "Házi francia szelet",
+   "category": "szeletek",
+   "image": "/img/hazi-francia-kremes-0-197.png",
+   "sliceImage": null,
+   "price": "950 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Ropogós vajas lapok közé töltött könnyű sárgakrém, tetején tejszínhabbal és fondannal vékonyan áthúzott vajaslappal.",
+    "Élvezeti értéke a vásárlás napján ideális!",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától kapható!",
+    "Elvitelre: 950 Ft/szelet",
+    "Helyszínen fogyasztva: 1150 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "hazi-sima-szelet": {
+   "slug": "hazi-sima-szelet",
+   "title": "Házi sima szelet",
+   "category": "szeletek",
+   "image": "/img/hazi-sima-kremes-0-198.png",
+   "sliceImage": null,
+   "price": "690 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Vajas lapok közé töltött könnyű sárgakrém, tetején vajas morzsa és porcukor szórással.",
+    "Élvezeti értéke a vásárlás napján ideális!",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától kapható!",
+    "Elvitelre: 690 Ft/szelet",
+    "Helyszínen fogyasztva: 890 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "pisztacia-torta-0": {
+   "slug": "pisztacia-torta-0",
+   "title": "Áfonyás rigókocka",
+   "category": "szeletek",
+   "image": "/img/afonyas-kocka-199.png",
+   "sliceImage": null,
+   "price": "1.100 Ft/db",
+   "sizes": [],
+   "body": [
+    "Csokoládés piskóta tejszínes csokoládé krémmel és áfonyás citromhabbal töltve, teteje áfonyával díszítve.",
+    "Csütörtöktől vasárnapig készítjük!",
+    "Helyszínen fogyasztva 1300 Ft/db"
+   ]
+  },
+  "malnas-rizsszelet": {
+   "slug": "malnas-rizsszelet",
+   "title": "Málnás rizsszelet",
+   "category": "szeletek",
+   "image": "/img/malnas-rizses-szelet-200.png",
+   "sliceImage": null,
+   "price": "1.050 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Hagyományos piskótalapon tejszínnel lazított tejberizs.\nTeteje málnával kirakva.",
+    "Szerdán 14 órától, csütörtöktől vasárnapig 10 órától kapható!",
+    "Elvitelre: 1050 Ft/szelet",
+    "Helyszínen fogyasztva: 1250 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "kokuszos-szelet": {
+   "slug": "kokuszos-szelet",
+   "title": "Kókuszos szelet",
+   "category": "szeletek",
+   "image": "/img/kokuszos-szelet-0-201.png",
+   "sliceImage": null,
+   "price": "690 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Házi kókuszos sütemény.",
+    "Csütörtöktől vasárnapig 10 órától kapható!",
+    "Elvitelre: 690 Ft/szelet",
+    "Helyszínen fogyasztva: 890 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "tiramisu-szelet": {
+   "slug": "tiramisu-szelet",
+   "title": "Tiramisu szelet",
+   "category": "szeletek",
+   "image": "/img/tiramisu-szelet-202.png",
+   "sliceImage": null,
+   "price": "990 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Kávés-rumos öntettel meglocsolt piskóta, tejszínhabbal lazított sajtkrémmel összetöltve. Teteje kakaóporral megszórva.",
+    "Szerdán 14 órától, csütörtöktől vasárnapig 10 órától kapható!",
+    "Elvitelre: 990 Ft/szelet",
+    "Helyszínen fogyasztva: 1190 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "rumos-puncsszelet": {
+   "slug": "rumos-puncsszelet",
+   "title": "Rumos puncsszelet",
+   "category": "szeletek",
+   "image": "/img/009-203.png",
+   "sliceImage": null,
+   "price": "700 Ft/db",
+   "sizes": [],
+   "body": [
+    "Puncsszelet rumos, enyhén narancsos jelleggel, csokoládéval áthúzva.",
+    "Csak felnőtteknek ajánljuk!",
+    "Csütörtöktől vasárnapig készítjük!",
+    "Elvitelre: 700 Ft/szelet",
+    "Helyszínen fogyasztva: 900 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "malnas-vaniliakocka": {
+   "slug": "malnas-vaniliakocka",
+   "title": "Málnás vaníliakocka",
+   "category": "szeletek",
+   "image": "/img/malna-kocka-204.png",
+   "sliceImage": null,
+   "price": "940 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Hagyományos piskótalapok között, vanília rúddal készített sárgakrém. Teteje málnával kirakva.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától kapható!",
+    "Elvitelre: 940 Ft/szelet",
+    "Helyszínen fogyasztva: 1140 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "malnas-omlett": {
+   "slug": "malnas-omlett",
+   "title": "Málnás omlett",
+   "category": "szeletek",
+   "image": "/img/malnas-omlett-205.png",
+   "sliceImage": null,
+   "price": "1.270 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Omlett lapok között, málnával ízesített tejkrém, málnaszemekkel.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától kapható!",
+    "Élvezeti értéke a vásárlás napján ideális!",
+    "Elvitelre: 1270 Ft/szelet",
+    "Helyszínen fogyasztva: 1470 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "csokoladetorta-szelet": {
+   "slug": "csokoladetorta-szelet",
+   "title": "Csokoládétorta szelet",
+   "category": "szeletek",
+   "image": "/img/csokolade-tortaszelet-0-206.png",
+   "sliceImage": null,
+   "price": "1.060 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Kakaós piskóta, főzött, teavajas csokoládé krémmel töltve,\nétcsokoládéval áthúzva.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától kapható!",
+    "Elvitelre: 1060 Ft/szelet",
+    "Helyszínen fogyasztva: 1260 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "eszty-torta-szelet": {
+   "slug": "eszty-torta-szelet",
+   "title": "Eszty torta szelet",
+   "category": "szeletek",
+   "image": "/img/eszterhazy-tortaszelet-0-207.png",
+   "sliceImage": null,
+   "price": "1.160 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Diós lap, diós tejhabkrémmel összetöltve.",
+    "Teteje fondánnal áthúzva.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 9 órától kapható!",
+    "Elvitelre: 1160 Ft/szelet",
+    "Helyszínen fogyasztva: 1360 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "narancsos-truffel-szelet": {
+   "slug": "narancsos-truffel-szelet",
+   "title": "Narancsos trüffel szelet",
+   "category": "szeletek",
+   "image": "/img/narancsos-truffel-tortaszelet-1-208.png",
+   "sliceImage": null,
+   "price": "1.100 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Csokoládés lapok, kandírozott narancshéjjal és csokoládé krémmel töltve.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 9 órától kapható!",
+    "Elvitelre: 1100 Ft/szelet",
+    "Helyszínen fogyasztva: 1300 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "nosztalgia-torta-szelet": {
+   "slug": "nosztalgia-torta-szelet",
+   "title": "Nosztalgia torta szelet",
+   "category": "szeletek",
+   "image": "/img/nosztalgia-dobos-tortaszelet-1-209.png",
+   "sliceImage": null,
+   "price": "1.060 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Nosztalgia lapok, teavajjal kikevert főzött csokoládé krémmel töltve. Teteje dobos cukorral áthúzva.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától kapható!",
+    "Elvitelre: 1060 Ft/szelet",
+    "Helyszínen fogyasztva: 1260 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "mandulas-mokka-torta-0": {
+   "slug": "mandulas-mokka-torta-0",
+   "title": "Roppanós mandulás mokka szelet",
+   "category": "szeletek",
+   "image": "/img/mandulas-mokka-tortaszelet-1-210.png",
+   "sliceImage": null,
+   "price": "1.160 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Mandulás kávés vajkrémtorta.",
+    "Szerdától vasárnapig 10 óra után kapható!",
+    "Elvitelre: 1160 Ft/szelet",
+    "Helyszínen fogyasztva: 1360 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "sacher-torta-szelet": {
+   "slug": "sacher-torta-szelet",
+   "title": "Sacher torta szelet",
+   "category": "szeletek",
+   "image": "/img/sacher-tortaszelet-211.png",
+   "sliceImage": null,
+   "price": "990 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Sacher piskóta, saját főzésű kajszibarack dzsemmel dúsan összetöltve, étcsokoládéval áthúzva.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 9 órától kapható!",
+    "Elvitelre: 990 Ft/szelet",
+    "Helyszínen fogyasztva: 1190 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "hungarocell-doboz-parfetortakhoz": {
+   "slug": "hungarocell-doboz-parfetortakhoz",
+   "title": "Hungarocell doboz parfétortákhoz",
+   "category": "parfetortak",
+   "image": "/img/dobozos-parfe-masolata.png",
+   "sliceImage": "/img/nincstortaszeletkep.png",
+   "sizes": [
+    {
+     "slices": "10",
+     "price": "3.600 Ft"
+    }
+   ],
+   "body": [
+    "Parfétortáinkat hőtárolós (hungarocell) dobozban tudják szállítani, max. 2 - 3 órán keresztül.",
+    "A hungarocell dobozokat beszerzési áron értékesítjük:",
+    "4, 6 szeletes parfé tortáknak: 3400 Ft/db",
+    "8, 10, 16 szeletes parfé tortáknak: 3600 Ft/db",
+    "24, 30, 40 szeletes parfé tortáknak: 3850 Ft/db",
+    "Ezek a hungarocell dobozok többszöri használatra készültek.",
+    "Kérjük, hogy használat után mossa el és legközelebbi parfétorta vásárlására hozza magával.",
+    "(A képen látható parfé torta illusztráció.)"
+   ]
+  },
+  "diszitett-parfetorta-csoki-eper-sztracsi-grillazs": {
+   "slug": "diszitett-parfetorta-csoki-eper-sztracsi-grillazs",
+   "title": "Díszített parfétorta: csoki-eper-sztracsi-grillázs",
+   "category": "parfetortak",
+   "image": "/img/diszitett-kerek-parfetorta-0.png",
+   "sliceImage": "/img/12-0.png",
+   "price": "4.700 Ft/kg",
+   "sizes": [
+    {
+     "slices": "10",
+     "price": "10.300 Ft"
+    },
+    {
+     "slices": "16",
+     "price": "14.600 Ft"
+    },
+    {
+     "slices": "24",
+     "price": "23.000 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 9-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "4 ízű parfétorta: csokoládé, eper, grillázs, sztracsatella parfé egymásra rétegezve és kandírozott narancshéjjal, pörkölt mandulával díszítve.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 10 vagy 16 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Rendelésre 30, illetve 40 szeletesben is kapható.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "diszitett-alagut-parfe-csoki-eper-sztracsi-grillazs": {
+   "slug": "diszitett-alagut-parfe-csoki-eper-sztracsi-grillazs",
+   "title": "Díszített alagút parfé: csoki-eper- sztracsi-grillázs",
+   "category": "parfetortak",
+   "image": "/img/diszitett-alagut-parfetorta.png",
+   "sliceImage": "/img/13-0.png",
+   "price": "4.700 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "8.000 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 9-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Alagút formába töltve: csokoládé, eper, grillázs és sztracsatella parfé egymásra rétegezve és\ntejszínhabbal, kandírozott narancshéjjal, pörkölt mandulával díszítve.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 8 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "malnahabos-parfetorta-0": {
+   "slug": "malnahabos-parfetorta-0",
+   "title": "Málnahabos parfétorta: málna-csoki- vanília-mogyoró",
+   "category": "parfetortak",
+   "image": "/img/rozsaszin-malnas-masolata-0.png",
+   "sliceImage": "/img/malnahabos.png",
+   "price": "4.700 Ft/kg",
+   "sizes": [
+    {
+     "slices": "10",
+     "price": "10.400 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Csokoládé, vanília, mogyoró és málna parfé rétegezve, málnás tejszínhabbal, málnával és csokoládé pasztillával díszítve.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 10 szeletes méretben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni."
+   ]
+  },
+  "malnahabos-bomba-malna-vanilia-alkoholoscsokiontetes-piskota": {
+   "slug": "malnahabos-bomba-malna-vanilia-alkoholoscsokiontetes-piskota",
+   "title": "Málnahabos bomba: málna-vanília -alkoholos,csokiöntetes piskóta",
+   "category": "parfetortak",
+   "image": "/img/malnahabos-bomba-parfetorta-masolata.png",
+   "sliceImage": "/img/malnahabos-parfe-0.png",
+   "price": "4.400 Ft/kg",
+   "sizes": [
+    {
+     "slices": "6",
+     "price": "5.800 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Málna, vanília parfé alkoholos-csokoládé öntetes piskótával.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 6 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni."
+   ]
+  },
+  "csokihabos-parfetorta-csoki-vanilia-grillazs": {
+   "slug": "csokihabos-parfetorta-csoki-vanilia-grillazs",
+   "title": "Csokihabos parfétorta: csoki-vanília-grillázs",
+   "category": "parfetortak",
+   "image": "/img/csokihabos-kerek-parfetorta-0.png",
+   "sliceImage": "/img/dau-06-16-13-350px.png",
+   "price": "4.550 Ft/kg",
+   "sizes": [
+    {
+     "slices": "10",
+     "price": "9.600 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Csokoládé, vanília és grillázs parfé rétegezve.",
+    "Csokoládés tejszínhabbal és csokiforgáccsal díszítve.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 10 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni."
+   ]
+  },
+  "sima-sziv-parfetorta-csoki-eper-vanilia": {
+   "slug": "sima-sziv-parfetorta-csoki-eper-vanilia",
+   "title": "Sima szív parfétorta: csoki-eper-vanília",
+   "category": "parfetortak",
+   "image": "/img/sima-sziv-parfetorta-0.png",
+   "sliceImage": "/img/6-0.png",
+   "price": "4.550 Ft/kg",
+   "sizes": [
+    {
+     "slices": "10",
+     "price": "9.100 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Csokoládé, vanília és eper parfé rétegezve.",
+    "Tejszínhabbal, cukor gyöngyökkel és cukor lepkékkel díszítve.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 10 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni."
+   ]
+  },
+  "tiramisu-bomba-csoki-tiramisu": {
+   "slug": "tiramisu-bomba-csoki-tiramisu",
+   "title": "Tiramisu bomba: csoki-tiramisu",
+   "category": "parfetortak",
+   "image": "/img/tiramisu-bomba-parfetorta-1.png",
+   "sliceImage": "/img/9-0.png",
+   "price": "4.450 Ft/kg",
+   "sizes": [
+    {
+     "slices": "6",
+     "price": "5.800 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Csokoládé, tejszín parfé rumos kávéöntetes piskótával.",
+    "Tejszínhabbal és kakaóporral díszítve.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 6 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni."
+   ]
+  },
+  "pisztacias-parfetorta-pisztacia-eper-csoki-vanilia": {
+   "slug": "pisztacias-parfetorta-pisztacia-eper-csoki-vanilia",
+   "title": "Pisztáciás parfétorta: pisztácia-eper-csoki-vanília",
+   "category": "parfetortak",
+   "image": "/img/pisztacias-kerek-parfetorta-1.png",
+   "sliceImage": "/img/pisztacias-parfe-torta-szelet.png",
+   "price": "4.700 Ft/kg",
+   "sizes": [
+    {
+     "slices": "10",
+     "price": "10.200 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Pisztácia, eper, csokoládé, vanília parfé rétegezve.\nTejszínhabbal és pisztáciával díszítve.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 10 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "sima-parfetorta-csoki-eper-sztracsi": {
+   "slug": "sima-parfetorta-csoki-eper-sztracsi",
+   "title": "Sima parfétorta: csoki-eper-sztracsi",
+   "category": "parfetortak",
+   "image": "/img/sima-parfetorta.png",
+   "sliceImage": "/img/10-0.png",
+   "price": "4.550 Ft/kg",
+   "sizes": [
+    {
+     "slices": "6",
+     "price": "5.900 Ft"
+    },
+    {
+     "slices": "8",
+     "price": "7.800 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Csokoládé, eper és sztracsatella parfé rétegezve.",
+    "Eper öntettel és tejszínhabbal díszítve.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 6 vagy 8 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni."
+   ]
+  },
+  "w-22": {
+   "slug": "w-22",
+   "title": "Málnaszemes parfétorta: csoki-málna",
+   "category": "parfetortak",
+   "image": "/img/malna-csoki-nagyobb.png",
+   "sliceImage": "/img/malnaszemes-epres.png",
+   "price": "4.550 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "8.200 Ft"
+    },
+    {
+     "slices": "12",
+     "price": "10.500 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Málna és csokoládé parfé rétegezve,",
+    "teteje málnaszemekkel kirakva.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 8 szeletes méretben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni."
+   ]
+  },
+  "w-10": {
+   "slug": "w-10",
+   "title": "Málnaszemes parfétorta: vanília-málna",
+   "category": "parfetortak",
+   "image": "/img/malna-vanilia-utolso.png",
+   "sliceImage": "/img/malnaszemes-vanilias.png",
+   "price": "4.550 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "8.200 Ft"
+    },
+    {
+     "slices": "12",
+     "price": "10.500 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Málna és vanília parfé rétegezve,",
+    "teteje málnaszemekkel kirakva.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 8 szeletes méretben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni."
+   ]
+  },
+  "triplacsokis-parfetorta-feher-tej-etcsokolade": {
+   "slug": "triplacsokis-parfetorta-feher-tej-etcsokolade",
+   "title": "Triplacsokis parfétorta: fehér-tej-étcsokoládé",
+   "category": "parfetortak",
+   "image": "/img/lesitett-tripla.png",
+   "sliceImage": "/img/triplacsoki-0.png",
+   "price": "4.550 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "7.800 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Fehér-, tej- és étcsokoládé parfék egymásra rétegezve,",
+    "alján csokoládépanírral, tetején csokilapokkal díszítve.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 8 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni."
+   ]
+  },
+  "csokidiszes-parfetorta-csoki-vanilia-malna": {
+   "slug": "csokidiszes-parfetorta-csoki-vanilia-malna",
+   "title": "Csokidíszes parfétorta: csoki-vanília-málna",
+   "category": "parfetortak",
+   "image": "/img/csokirozsas-kerek-parfetorta-0.png",
+   "sliceImage": "/img/dau-06-16-3-350px.png",
+   "price": "4.600 Ft/kg",
+   "sizes": [
+    {
+     "slices": "10",
+     "price": "10.200 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Csokoládé, vanília és málna parfé rétegezve.",
+    "Tejszínhabbal és csokirózsával díszítve.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 10 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni."
+   ]
+  },
+  "mangos-bomba-mango-eper-grillazs": {
+   "slug": "mangos-bomba-mango-eper-grillazs",
+   "title": "Mangós bomba: mangó-eper-grillázs",
+   "category": "parfetortak",
+   "image": "/img/mango-bomba2-0.png",
+   "sliceImage": "/img/nincstortaszeletkep.png",
+   "price": "4.700 Ft/kg",
+   "sizes": [
+    {
+     "slices": "6",
+     "price": "7.100 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Mangó, eper és grillázs parfé rétegezve.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 6 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni."
+   ]
+  },
+  "sajtos-pogacsa": {
+   "slug": "sajtos-pogacsa",
+   "title": "Sajtos pogácsa",
+   "category": "sos-sutodei-termekek",
+   "image": "/img/apro-sajtos-pogacsa-0.png",
+   "sliceImage": null,
+   "price": "5.100 Ft/kg",
+   "sizes": [],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Félzsíros, félkemény sajttal készült vajas pogácsatészta. (Kisebb méretű)",
+    "Termékeinket frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Rendelést 0,5 kg-os egységekben tudunk felvenni!",
+    "(0,5 kg, 1 kg, 1,5 kg stb..)",
+    "Helyszínen fogyasztva: 170 Ft/db"
+   ]
+  },
+  "kis-gouda-sajtos-pogacsa": {
+   "slug": "kis-gouda-sajtos-pogacsa",
+   "title": "Kis gouda sajtos pogácsa",
+   "category": "sos-sutodei-termekek",
+   "image": "/img/sajtos-pogacsa.png",
+   "sliceImage": null,
+   "price": "5.800 Ft/kg",
+   "sizes": [],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Tehéntúróval gyúrt vajas pogácsatészta, alul-felül gouda sajttal.",
+    "Termékeinket frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Rendelést 0,5 kg-os egységekben tudunk felvenni!",
+    "(0,5 kg, 1 kg, 1,5 kg stb..)",
+    "Helyszínen fogyasztva: 170 Ft/db"
+   ]
+  },
+  "juhturos-kis-pogacsa-napraforgomaggal-0": {
+   "slug": "juhturos-kis-pogacsa-napraforgomaggal-0",
+   "title": "Juhtúrós kis pogácsa napraforgómaggal",
+   "category": "sos-sutodei-termekek",
+   "image": "/img/daubner-2021-02-06-62.png",
+   "sliceImage": null,
+   "price": "5.600 Ft/kg",
+   "sizes": [],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Juhtúrós, vajas pogácsatészta, élesztővel lazítva, napraforgómaggal megszórva.",
+    "Termékeinket frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Rendelést 0,5 kg-os egységekben tudunk felvenni!",
+    "(0,5 kg, 1 kg, 1,5 kg stb..)",
+    "Helyszínen fogyasztva: 170 Ft/db"
+   ]
+  },
+  "sajtos-rolo": {
+   "slug": "sajtos-rolo",
+   "title": "Sajtos roló",
+   "category": "sos-sutodei-termekek",
+   "image": "/img/sajtos-rolo.png",
+   "sliceImage": null,
+   "price": "8.000 Ft/kg",
+   "sizes": [],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Vajas tészta, tejfölös trappista sajtkrémmel töltve,\nkét vége reszelt sajtba mártva.",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) rendelést nem tudunk felvenni a sajtos rolóból, csak szabad kapacitás esetén készítjük.",
+    "Köszönjük megértésüket!",
+    "Termékeinket frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Rendelést 0,5 kg-os egységekben tudunk felvenni!",
+    "(0,5 kg, 1 kg, 1,5 kg stb..)",
+    "Helyszínen fogyasztva: 230 Ft/db"
+   ]
+  },
+  "tepertos-pogacsa-0": {
+   "slug": "tepertos-pogacsa-0",
+   "title": "Tepertős korong",
+   "category": "sos-sutodei-termekek",
+   "image": "/img/pogacsa.png",
+   "sliceImage": null,
+   "price": "4.400 Ft/kg",
+   "sizes": [],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Tepertős, vajas hajtogatott pogácsatészta, élesztővel lazítva.",
+    "Termékeinket frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Rendelést 0,5 kg-os egységekben tudunk felvenni!",
+    "(0,5 kg, 1 kg, 1,5 kg stb..)",
+    "Helyszínen fogyasztva: 210 Ft/db"
+   ]
+  },
+  "burgonyas-nagy-pogacsa": {
+   "slug": "burgonyas-nagy-pogacsa",
+   "title": "Burgonyás nagy pogácsa",
+   "category": "sos-sutodei-termekek",
+   "image": "/img/burgonyas-pogacsa.png",
+   "sliceImage": null,
+   "price": "4.900 Ft/kg",
+   "sizes": [],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Friss, főtt burgonyával készült vajas pogácsatészta.",
+    "Termékeinket frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Rendelést 0,5 kg-os egységekben tudunk felvenni!",
+    "(0,5 kg, 1 kg, 1,5 kg stb..)",
+    "Helyszínen fogyasztva: 300 Ft/db"
+   ]
+  },
+  "tokmagos-nagy-pogacsa": {
+   "slug": "tokmagos-nagy-pogacsa",
+   "title": "Tökmagos nagy pogácsa",
+   "category": "sos-sutodei-termekek",
+   "image": "/img/tokmagos-pogacsa.png",
+   "sliceImage": null,
+   "price": "5.000 Ft/kg",
+   "sizes": [],
+   "body": [
+    "Burgonyás pogácsatészta tökmaggal dúsítva, élesztővel lazítva.",
+    "Karácsonyi időszakban (november 27-től) rendelést nem tudunk felvenni a tökmagos pogácsából, csak szabad kapacitás esetén készítjük.",
+    "Köszönjük megértésüket!",
+    "Helyszínen fogyasztva: 300 Ft/db"
+   ]
+  },
+  "hazmester-stangli": {
+   "slug": "hazmester-stangli",
+   "title": "Házmester stangli",
+   "category": "sos-sutodei-termekek",
+   "image": "/img/hazmester-stangli.png",
+   "sliceImage": null,
+   "price": "4.600 Ft/kg",
+   "sizes": [],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Füstölt sajttal, zsírral készült tészta, élesztővel lazítva,\nkömény-, napraforgó- és lenmaggal megszórva.",
+    "Termékeinket frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Rendelést 0,5 kg-os egységekben tudunk felvenni!",
+    "(0,5 kg, 1 kg, 1,5 kg stb..)",
+    "Helyszínen fogyasztva: 210 Ft/db"
+   ]
+  },
+  "kapros-turos-burekasz": {
+   "slug": "kapros-turos-burekasz",
+   "title": "Kapros-túrós burekász",
+   "category": "sos-sutodei-termekek",
+   "image": "/img/kapros-burekasz.png",
+   "sliceImage": null,
+   "price": "5.900 Ft/kg",
+   "sizes": [],
+   "body": [
+    "Hajtogatott vajas tészta, kapros túrókrémmel töltve, sajttal megszórva.",
+    "Csütörtöktől vasárnapig készítjük!",
+    "Karácsonyi időszakban (november 27-től) rendelést nem tudunk felvenni a kapros-túrós burekászra, csak szabad kapacitás esetén készítjük.",
+    "Köszönjük megértésüket!",
+    "Helyszínen fogyasztva: 370 Ft/db"
+   ]
+  },
+  "sajtos-masni": {
+   "slug": "sajtos-masni",
+   "title": "Sajtos masni",
+   "category": "sos-sutodei-termekek",
+   "image": "/img/masni2-0jo-0.png",
+   "sliceImage": null,
+   "price": "5.900 Ft/kg",
+   "sizes": [],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Hajtogatott vajas tészta, sajttal megszórva.",
+    "Termékeinket frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Rendelést 0,5 kg-os egységekben tudunk felvenni!",
+    "(0,5 kg, 1 kg, 1,5 kg stb..)",
+    "Helyszínen fogyasztva: 210 Ft/db"
+   ]
+  },
+  "szilvas-papucs": {
+   "slug": "szilvas-papucs",
+   "title": "Szilvás papucs",
+   "category": "sos-sutodei-termekek",
+   "image": "/img/szilvas-papucs-0.png",
+   "sliceImage": null,
+   "price": "5.000 Ft/kg",
+   "sizes": [],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Tepertős tészta, szilvalekvárral töltve.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!",
+    "Termékeinket frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Rendelést 0,5 kg-os egységekben tudunk felvenni!",
+    "(0,5 kg, 1 kg, 1,5 kg stb..)",
+    "Helyszínen fogyasztva: 270 Ft/db"
+   ]
+  },
+  "sos-sutemenyek-diszcsomagolasban-0": {
+   "slug": "sos-sutemenyek-diszcsomagolasban-0",
+   "title": "Sós sütemények díszcsomagolásban",
+   "category": "sos-sutodei-termekek",
+   "image": "/img/11-es-0.png",
+   "sliceImage": null,
+   "sizes": [],
+   "body": [
+    "Sós sütemények árai:",
+    "[http://daubnercukraszda.hu/sos-sutodei-termekek](/kinalat/sos-sutodei-termekek)",
+    "+ Díszcsomagolás ára: 200 Ft"
+   ]
+  },
+  "dios-mazsolas-tekercs": {
+   "slug": "dios-mazsolas-tekercs",
+   "title": "Diós mazsolás tekercs",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/bejgli1-0.png",
+   "sliceImage": null,
+   "price": "3.650 Ft/db",
+   "sizes": [],
+   "table": [
+    [
+     [
+      "Diós mazsolás tekercs",
+      "Összetevők: Dió 21,6%, Búzafinomliszt (búza,aszkorbinsav:E300), Kristálycukor,",
+      "Tehéntej pasztőrözött3,6%, Vaj, Mazsola 7% (mazsola,növényi olaj:napraforgómag),",
+      "Sertészsír (sertézsír,dextróz), Tojássárgája lé (étkezési sav:citromsav, tartósítószer:",
+      "kálium-szorbát), Tojás, Méz, Diós morzsa [tojás egész,kristálycukor, búzafinomliszt (búza,aszkorbinsav:E300), mandula, étolaj, dió, búzakeményítő, rizsliszt, isosweet (fruktóz-glükózszörp), citrom, étcsokoládé 72%(Kakaómassza, cukor, kakaóvaj, vaníliakivonat, emulgeálószer (E322-szója), kakaópor 22-24% (kakaó, savanyúságot szabályozó anyag:E524, E 501i),kristályvanillin, sütőpor (térfogatnövelő szerek: nátrium- karbonátok E500, difoszfátok E450], Élesztő, Víz, Citrom, Narancs, Tejszín 33% zsírtartalmú (stabilizátor E407), Só (NaCl, csomósodást gátló:nátrium-ferrocianid E535), Finomszesz(96% etil-alkohol), Kristályvanillin, Fahéj.",
+      "Allergének: Dió, Glutén(Búza), Tej, Tojás, Mandula, Szójabab.",
+      "Nyomokban egyéb dióféléket, kén-dioxidot tartalmazhat!",
+      "Tápérték tartalom 100g termékban: Energia 1720kJ/411 kcal;Zsír: 26g, amelyből telített zsírsavak: 8,2g; Szénhidrát: 39g, amelyből cukrok: 20g; Rost: 1,6g, Fehérje: 7,1g; Só:0,28.",
+      "A keresztszennyeződés lehetősége miatt minden termékünk nyomokban tartalmazhat bármilyen allergént, ezért termékeinket ételallergiával vagy allergén-intoleranciával élők kizárólag saját felelősségükre fogyaszthatják."
+     ]
+    ]
+   ],
+   "body": [
+    "Pozsonyi tészta mazsolás, durva diós töltelékkel.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!",
+    "Minőségét megőrzi a gyártástól 6 hétig, hűvös helyen tárolva!",
+    "50 dkg / darab"
+   ]
+  },
+  "diopures-tekercs": {
+   "slug": "diopures-tekercs",
+   "title": "Diópürés tekercs",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/diopures-bejgli-0.png",
+   "sliceImage": null,
+   "price": "3.650 Ft/db",
+   "sizes": [],
+   "table": [
+    [
+     [
+      "Diópürés tekercs",
+      "Összetevők: Dió (27,1%), Kristálycukor, Búzafinomliszt (búza,aszkorbinsav:E300),",
+      "Pasztőrözött tehéntej 3,6% zsírtartalom, Vaj, Méz, Diós morzsa [tojás egész, kristálycukor, búzafinomliszt (búza,aszkorbinsav:E300), mandula, étolaj, dió, búzakeményítő, rizsliszt, isosweet (fruktóz-glükózszörp), citrom, étcsokoládé 72% (Kakaómassza, cukor, kakaóvaj, vaníliakivonat, emulgeálószer (E322-szója), kakaópor 22-24% (kakaó, savanyúságot szabályozó anyag:E524, E 501i), kristályvanillin, sütőpor (térfogatnövelő szerek: nátrium- karbonátok E500, difoszfátok E450], Sertészsír (sertészsír,dextróz), Tojássárgája lé (étkezési sav:",
+      "citromsav,tartósítószer:kálium-szorbát), Tojás egész, Élesztő, Citrom, Tejszín (tejszín",
+      "33%zsírtartalmú,stabilizátor E407), Víz, Só (nátrium-klorid, csomósodást gátló anyag:",
+      "nátrium-ferrocianid E535), Finomszesz(96%etil-alkohol),Fahéj,Kristályvanillin,Narancs",
+      "Allergének: Dió, Glutén (Búza), Tej, Tojás, Mandula, Szójabab.",
+      "Egyéb dióféléket is tartalmazhat!",
+      "Tápérték tartalom 100g termékben: Energia:1771kJ/423kcal; Zsír:28g,amelyből telített zsírsavak:7,7g; Szénhidrát:38g, amelyből cukrok:24g; Rost:2g, Fehérje:7,5g; Só:0,23g.",
+      "A keresztszennyeződés lehetősége miatt minden termékünk nyomokban tartalmazhat bármilyen allergént, ezért termékeinket ételallergiával vagy allergén-intoleranciával élők kizárólag saját felelősségükre fogyaszthatják."
+     ]
+    ]
+   ],
+   "body": [
+    "Pozsonyi tészta mazsola nélküli diópürével töltve.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!",
+    "Minőségét megőrzi a gyártástól 6 hétig, hűvös helyen tárolva!",
+    "50 dkg / darab"
+   ]
+  },
+  "makos-mazsolas-tekercs": {
+   "slug": "makos-mazsolas-tekercs",
+   "title": "Mákos mazsolás tekercs",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/bejgli1a-0.png",
+   "sliceImage": null,
+   "price": "3.550 Ft/db",
+   "sizes": [],
+   "table": [
+    [
+     [
+      "Mákos mazsolás tekercs",
+      "Összetevők: Búzafinomliszt (búza, aszkorbinsav:E300), Kristálycukor, Mák(16,7%), Pasztőrözött tehéntej (3,6% zsírtartalom), Vaj, Mazsola (6,6%) (mazsola, napraforgóolaj), Sertészsír (sertészsír,dextróz), Tojássárgája lé (tojássárgája, étkezési sav:citromsav, tartósítószer:kálium-szorbát), Tojás, Méz, Édes morzsa [tojás, búzafinomliszt (búza, aszkorbinsav:E300), kristálycukor, étolaj, étcsokoládé (kakaómassza,cukor,kakaóvaj,vaníliakivonat,emulgeálószer:szójalecitin), kakaópor (kakaó 22–24% zsírtartalom, savanyúságot szabályozó anyag: E524, E501i), búzakeményítő, fruktóz-glükózszörp, sütőpor (térfogatnövelő szerek (nátrium- karbonátok:E500, difoszfátok:E450, keményítő), aroma:vanillin],Víz, Élesztő,",
+      "Citrom, Tejszín(33% zsírtartalom, stabilizátor:E407), Narancs, Só(NaCl,csomósodást gátló: nátrium-ferrocianid E535), Finomszesz (96% etil-alkohol), aroma:vanillin.",
+      "Allergének: Glutén (Búza), Tej, Tojás, Szójabab.",
+      "Nyomokban dióféléket (dió, mogyoró, mandula, pisztácia), kén-dioxidot tartalmazhat.",
+      "Tápértékadatok 100g termékben: Energia:1593kJ/381kcal; Zsír:19g,amelyből telített zsírsavak:6,9g; Szénhidrát:46g, amelyből cukrok:26g; Rost:3,4g, Fehérje:6,8g; Só:0,26g.",
+      "A keresztszennyeződés lehetősége miatt minden termékünk nyomokban tartalmazhat bármilyen allergént, ezért termékeinket ételallergiával vagy allergén-intoleranciával élők kizárólag saját felelősségükre fogyaszthatják."
+     ]
+    ]
+   ],
+   "body": [
+    "Pozsonyi tészta mazsolás mákkal töltve.",
+    "Minőségét megőrzi a gyártástól 6 hétig, hűvös helyen tárolva!",
+    "50 dkg / darab"
+   ]
+  },
+  "makpures-tekercs": {
+   "slug": "makpures-tekercs",
+   "title": "Mákpürés tekercs",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/makpures-tekercs.png",
+   "sliceImage": null,
+   "price": "3.550 Ft/db",
+   "sizes": [],
+   "table": [
+    [
+     [
+      "Mákpürés tekercs",
+      "Összetevők: Mák (21,4%), Kristálycukor, Búzafinomliszt (búza, aszkorbinsav:E300), Pasztőrözött tehéntej (3,6% zsírtartalom), Vaj, Méz, Édes morzsa [tojás, búzafinomliszt (búza, aszkorbinsav:E300),kristálycukor,étolaj, étcsokoládé (kakaómassza, cukor, kakaóvaj, vaníliakivonat, emulgeálószer: szójalecitin), kakaópor (kakaó 22–24% zsírtartalom,savanyúságot szabályozó anyag:E524,E501i), búzakeményítő, fruktóz-glükózszörp, sütőpor (térfogatnövelő szerek: nátrium- karbonátok:E500,difoszfátok:E450, keményítő),aroma:vanillin], Sertészsír (sertészsír, dextróz), Tojássárgája lé (tojássárgája lé,étkezési sav:citromsav,tartósítószer:",
+      "kálium-szorbát), Egész tojás, Citrom, Élesztő, Tejszín (tejszín 33% zsírtartalom, stabilizátor:E407), Víz, Só (NaCl, csomósodást gátló: nátrium-ferrocianid:",
+      "E535), Napraforgó étolaj, Finomszesz (96% etil-alkohol), aroma: vanillin.",
+      "Allergének: Glutén (Búza), Tej, Tojás, Szójabab.",
+      "Nyomokban tartalmazhat dióféléket (dió, mogyoró, mandula, pisztácia).",
+      "Tápértékadatok 100g termékben: Energia:1651 kJ/ 394 kcal; Zsír:21g, amelyből telített zsírsavak:8,2g; Szénhidrát:39g, amelyből cukrok:20g; Rost:1,6g, Fehérje:7,1g; Só:0,28g.",
+      "A keresztszennyeződés lehetősége miatt minden termékünk nyomokban tartalmazhat bármilyen allergént, ezért termékeinket ételallergiával vagy allergén-intoleranciával élők kizárólag saját felelősségükre fogyaszthatják."
+     ]
+    ]
+   ],
+   "body": [
+    "Pozsonyi tészta mazsola nélküli mákpürével töltve.",
+    "Minőségét megőrzi a gyártástól 6 hétig, hűvös helyen tárolva!",
+    "50 dkg / darab"
+   ]
+  },
+  "szilvas-mandulas-tekercs": {
+   "slug": "szilvas-mandulas-tekercs",
+   "title": "Szilvás mandulás tekercs",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/szilvas-mandulas-vegleges.png",
+   "sliceImage": null,
+   "price": "3.650 Ft/db",
+   "sizes": [],
+   "table": [
+    [
+     [
+      "Szilvás-mandulás tekercs",
+      "Összetevők: Szilva (31,6%), Búzafinomliszt (búza, aszkorbinsav:E300),",
+      "Vaj, Mandula (13,9%), Kristálycukor, Pasztőrözött tehéntej (3,6% zsírtartalom),",
+      "Sertészsír (sertészsír,dextróz), Tojássárgája lé (tojássárgája lé, étkezési sav:",
+      "citromsav,tartósítószer:kálium-szorbát), Tojás egész, Élesztő, Tejszín(tejszín 33% zsírtartalom, stabilizátor:E407), Citrom, Só (nátrium-klorid, csomósodást gátló:",
+      "nátrium-ferrocianid:E535), Finomszesz (96% etil-alkohol), aroma: vanillin, Víz.",
+      "Allergének: Glutén (Búza), Mandula, Tej, Tojás.",
+      "Nyomokban egyéb dióféléket (dió, mogyoró, pisztácia) tartalmazhat.",
+      "Tápértékadatok 100 g termékben: Energia 1439kJ/346 kcal; Zsír: 24g, amelyből telített zsírsavak: 11g; Szénhidrát: 27g, amelyből cukrok: 12g;",
+      "Rost: 0,5g, Fehérje: 6,4g; Só:0,22g",
+      "A keresztszennyeződés lehetősége miatt minden termékünk nyomokban tartalmazhat bármilyen allergént, ezért termékeinket ételallergiával vagy allergén-intoleranciával élők kizárólag saját felelősségükre fogyaszthatják."
+     ]
+    ]
+   ],
+   "body": [
+    "Pozsonyi tészta szilvalekvárral és darált mandulával töltve.",
+    "Minőségét megőrzi a gyártástól 4 hétig, hűvös helyen tárolva!",
+    "50 dkg / darab"
+   ]
+  },
+  "gesztenyes-narancsos-tekercs": {
+   "slug": "gesztenyes-narancsos-tekercs",
+   "title": "Gesztenyés-narancsos tekercs",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/gesztenyes-tekercs2.png",
+   "sliceImage": null,
+   "price": "3.850 Ft/db",
+   "sizes": [],
+   "table": [
+    [
+     [
+      "Gesztenyés-narancsos tekercs",
+      "Összetevők: Gesztenye (33,1%) (főtt gesztenyebél 72%, cukor, vanília-, rumaroma), Búzafinomliszt (búza,aszkorbinsav:E300), Vaj, Kristálycukor,",
+      "Víz, Narancs (3,2%), Pasztőrözött tehéntej (3,6% zsírtartalmú),",
+      "Tojássárgája lé (étkezési sav: citromsav, tartósítószer: kálium-szorbát),",
+      "Sertészsír (sertészsír, dextróz), Tojás egész, Rum (víz, cukornádpárlat),",
+      "Élesztő, Tejszín (tejszín 33% zsírtartalmú, stabilizátor: E407), Citrom,",
+      "Só (nátrium-klorid, csomósodást gátló anyag: nátrium-ferrocianid E535),",
+      "Finomszesz (96% etil-alkohol), aroma: vanillin",
+      "Allergének: Glutén (Búza), Tej, Tojás.",
+      "Nyomokban dióféléket (dió,mogyoró,mandula,pisztácia) tartalmazhat.",
+      "Tápértékadatok 100 g termékben: Energia 1387kJ/332 kcal;",
+      "Zsír: 15g, amelyből telített zsírsavak: 9,2g; Szénhidrát: 43g, amelyből cukrok: 24g; Rost: 0g, Fehérje: 4g; Só:0,22g",
+      "A keresztszennyeződés lehetősége miatt minden termékünk nyomokban tartalmazhat bármilyen allergént, ezért termékeinket ételallergiával vagy allergén-intoleranciával élők kizárólag saját felelősségükre fogyaszthatják."
+     ]
+    ]
+   ],
+   "body": [
+    "Pozsonyi tészta kandírozott narancshéjjal dúsított gesztenyével töltve.",
+    "Minőségét megőrzi a gyártástól 3 hétig, hűvös helyen tárolva!",
+    "50 dkg / darab"
+   ]
+  },
+  "marcipanos-narancsos-tekercs": {
+   "slug": "marcipanos-narancsos-tekercs",
+   "title": "Marcipános-narancsos tekercs",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/marcipan-narancsos-honlapra-2-0.png",
+   "sliceImage": null,
+   "price": "3.850 Ft/db",
+   "sizes": [],
+   "table": [
+    [
+     [
+      "Marcipános-narancsos tekercs",
+      "Összetevők: Marcipán 31,3% (mandula 52%, cukor, víz, invert cukorszirup, etanol), Búzafinomliszt (búza, aszkorbinsav:E300), Vaj, Kristálycukor,",
+      "Víz, Narancs, Pasztőrözött tehéntej (3,6% zsírtartalom), Tojássárgája lé (étkezési sav: citromsav, tartósítószer: kálium-szorbát), Sertészsír (sertészsír, dextróz), Tojás egész, Vodka (víz, gabonapárlat), Élesztő,",
+      "Tejszín (tejszín 33% zsírtartalmú, stabilizátor:E407), Citrom, Só (nátrium-klorid, csomósodást gátló anyag: nátrium-ferrocianid: E535),",
+      "Finomszesz (96% etil-alkohol), aroma: vanillin",
+      "Allergének: Mandula, Glutén (Búza), Tej, Tojás.",
+      "Nyomokban egyéb dióféléket (dió, mogyoró, pisztácia) is tartalmazhat.",
+      "Tápértékadatok 100 g termékben: Energia 1745kJ/417 kcal; Zsír: 25g, amelyből telített zsírsavak: 11g; Szénhidrát: 38g, amelyből cukrok: 26g;",
+      "Rost: 0g, Fehérje: 7g; Só:0,22g",
+      "A keresztszennyeződés lehetősége miatt minden termékünk nyomokban tartalmazhat bármilyen allergént, ezért termékeinket ételallergiával vagy allergén-intoleranciával élők kizárólag saját felelősségükre fogyaszthatják."
+     ]
+    ]
+   ],
+   "body": [
+    "Pozsonyi tészta kandírozott narancshéjjal dúsított marcipánnal töltve.",
+    "Minőségét megőrzi a gyártástól 4 hétig, hűvös helyen tárolva!",
+    "50 dkg / darab"
+   ]
+  },
+  "zserbo-tekercs": {
+   "slug": "zserbo-tekercs",
+   "title": "Zserbó tekercs",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/suti2.png",
+   "sliceImage": null,
+   "price": "5.000 Ft/db",
+   "sizes": [],
+   "table": [
+    [
+     [
+      "Zserbó tekercs",
+      "Összetevők: Étcsokoládé 31,3% (kakaómassza, cukor, kakaóvaj, emulgeálószer:",
+      "szójalecitin, vaníliakivonat), Búzafinomliszt (búza, aszkorbinsav: E300),",
+      "Kristálycukor,Sárgabarack 10,6%,Dió,Vaj,Pasztőrözött tehéntej(3,6%zsírtartalmú), Tojássárgája lé (étkezési sav: citromsav, tartósítószer: kálium-szorbát), Sertészsír (sertészsír,dextróz),Tojás egész,Élesztő,Tejszín (tejszín 33%zsírtartalmú,stabilizátor:",
+      "E407), Pektin (pektin:E440, szacharóz), Citrom, Só (nátrium-klorid, csomósodást gátló:nátrium-ferrocianid:E535),Finomszesz(96% etil-alkohol),aroma:vanillin,Víz.",
+      "Allergének: Szójabab, Glutén (Búza), Dió, Tej, Tojás.",
+      "Nyomokban egyéb dióféléket (mogyoró, mandula, pisztácia) is tartalmazhat.",
+      "A kakaó szárazanyag tartalom az étcsokoládéban legalább 60%.",
+      "Tápértékadatok 100 g termékben: Energia 1885kJ/452 kcal; Zsír: 28g, amelyből telített zsírsavak: 14g; Szénhidrát: 41g, amelyből cukrok: 28g;",
+      "Rost: 1g, Fehérje: 6,2g; Só:0,19g.",
+      "A keresztszennyeződés lehetősége miatt minden termékünk nyomokban tartalmazhat bármilyen allergént, ezért termékeinket ételallergiával vagy allergén-intoleranciával élők kizárólag saját felelősségükre fogyaszthatják."
+     ]
+    ]
+   ],
+   "body": [
+    "Pozsonyi tészta baracklekvárral, dió töltelékkel és csokiáthúzással.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!",
+    "Minőségét megőrzi a gyártástól 6 hétig, hűvös helyen tárolva!",
+    "Súlya kb. 55 dkg"
+   ]
+  },
+  "dios-puszedli-dobozban-kb-50-dkg": {
+   "slug": "dios-puszedli-dobozban-kb-50-dkg",
+   "title": "Diós puszedli dobozban kb. 50 dkg",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/dios-puszedli-moszis-dobozban-0.png",
+   "sliceImage": null,
+   "price": "3.200 Ft/db",
+   "sizes": [],
+   "body": [
+    "Dió tojásfehérjével, kristálycukorral és citromhéjjal resztelve,\nmajd kisütve.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!",
+    "Termékeinket frissen készítjük, így átmeneti készlethiány előfordulhat."
+   ]
+  },
+  "puszedlik-dobozban-kb-70-dkg": {
+   "slug": "puszedlik-dobozban-kb-70-dkg",
+   "title": "Puszedlik dobozban kb. 70 dkg",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/vegyes-puszedli-teglalap-dobozban-sotetebb-0.png",
+   "sliceImage": null,
+   "price": "5.700 Ft/db",
+   "sizes": [],
+   "body": [
+    "Diós és mandulás puszedli dobozba csomagolva.",
+    "Diós puszedli: Dió tojásfehérjével, kristálycukorral és citromhéjjal resztelve, majd kisütve.",
+    "Mandulás puszedli: Darált mandula, dió, cukor tojásfehérjével összekeverve, szeletelt mandulában meghempergetve és kisütve, amaréna meggyel díszítve.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "dios-puszedli": {
+   "slug": "dios-puszedli",
+   "title": "Diós puszedli",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/dios-puszedli.png",
+   "sliceImage": null,
+   "price": "6.400 Ft/kg",
+   "sizes": [],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Dió tojásfehérjével, kristálycukorral és citromhéjjal resztelve,\nmajd kisütve.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!",
+    "Termékeinket frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Rendelést 0,5 kg-os egységekben tudunk felvenni!",
+    "(0,5 kg, 1 kg, 1,5 kg stb..)"
+   ]
+  },
+  "mandulas-puszedli": {
+   "slug": "mandulas-puszedli",
+   "title": "Mandulás puszedli",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/mandulas-puszedli.png",
+   "sliceImage": null,
+   "price": "7.400 Ft/kg",
+   "sizes": [],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Darált mandula, dió, cukor tojásfehérjével összekeverve, szeletelt mandulában meghempergetve és kisütve, amaréna meggyel díszítve.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!",
+    "Termékeinket frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Rendelést 0,5 kg-os egységekben tudunk felvenni!",
+    "(0,5 kg, 1 kg, 1,5 kg stb..)"
+   ]
+  },
+  "meggyes-pite": {
+   "slug": "meggyes-pite",
+   "title": "Meggyes pite",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/meggyes-pite.png",
+   "sliceImage": null,
+   "price": "890 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Meggyes töltelék, omlós vaníliás tészta közé töltve, dióval megszórva.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!",
+    "Helyszínen fogyasztva: 1090 Ft/szelet"
+   ]
+  },
+  "turos-vagy-meggyes-rudacska": {
+   "slug": "turos-vagy-meggyes-rudacska",
+   "title": "Túrós vagy meggyes rudacska",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/mini-turos-retes1-0.png",
+   "sliceImage": null,
+   "price": "5.200 Ft/kg",
+   "sizes": [],
+   "body": [
+    "Mazsolás túróval töltött házi leveles tészta.",
+    "Meggyes töltelékkel készült házi leveles tészta.",
+    "1 kg átlagosan 30 darabot tartalmaz. A darabszám mérettől függően eltérhet."
+   ]
+  },
+  "dios-kifli": {
+   "slug": "dios-kifli",
+   "title": "Diós kifli",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/pozsonyi-kifli.png",
+   "sliceImage": null,
+   "price": "840 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Omlós tészta diós töltelékkel.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!",
+    "Helyszínen fogyasztva: 1040 Ft/db"
+   ]
+  },
+  "szaloncukor-henger-alaku-dobozban-0": {
+   "slug": "szaloncukor-henger-alaku-dobozban-0",
+   "title": "Szaloncukor henger alakú dobozban",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/szaloncukor-henger.png",
+   "sliceImage": null,
+   "price": "4.500 Ft/db",
+   "sizes": [],
+   "body": [
+    "Súlya kb. 20 dkg (kb.16 db)",
+    "Vegyes ízű szaloncukor henger alakú dobozban:",
+    "4 500 Ft/csomag",
+    "(kávés, marcipános, marcipán-narancsos, málnakrémes, mogyorós, pisztáciás, kókuszos, tojáslikőrös szaloncukrokat tartalmaz)",
+    "Száraz, hűvös helyen tárolandó!",
+    "A keresztszennyeződés lehetősége miatt minden termékünk nyomokban tartalmazhat bármilyen allergént, ezért termékeinket ételallergiával vagy allergén-intoleranciával élők kizárólag saját felelősségükre fogyaszthatják."
+   ]
+  },
+  "nagy-csokolade-csizma-bonbonokkal-0": {
+   "slug": "nagy-csokolade-csizma-bonbonokkal-0",
+   "title": "Szaloncukor dobozban",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/dobozos-szaloncukor-honlapra-vegleges.png",
+   "sliceImage": null,
+   "price": "6.900 Ft/db",
+   "sizes": [],
+   "body": [
+    "Vegyes ízű szaloncukor téglalap alakú dobozban:",
+    "Súlya kb. 40 dkg",
+    "(kávés, marcipános, marcipán-narancsos, málnakrémes, mogyorós, pisztáciás, kókuszos, tojáslikőrös szaloncukrokat tartalmaz)",
+    "Száraz, hűvös helyen tárolandó!",
+    "A keresztszennyeződés lehetősége miatt minden termékünk nyomokban tartalmazhat bármilyen allergént, ezért termékeinket ételallergiával vagy allergén-intoleranciával élők kizárólag saját felelősségükre fogyaszthatják.",
+    "Ára: 6 900 Ft/doboz"
+   ]
+  },
+  "szaloncukor-valogatas-celofanban-izek-es-arak-megtekintesehez-kattintson-kepre-0": {
+   "slug": "szaloncukor-valogatas-celofanban-izek-es-arak-megtekintesehez-kattintson-kepre-0",
+   "title": "Szaloncukor válogatás celofánban",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/szaloncukor-celofano-honlara.png",
+   "sliceImage": null,
+   "price": "7.750 Ft/db",
+   "sizes": [],
+   "body": [
+    "Súlya: kb. 50 dkg (kb. 40 db)",
+    "Vegyes ízű szaloncukor: 7 750 Ft/csomag",
+    "(kávés, marcipános, marcipán-narancsos, málnakrémes, mogyorós, pisztáciás, tojáslikőrős, kókuszos ízű szaloncukrokat tartalmaz)",
+    "A csomag változó összeállítású szaloncukrokat tartalmazhat.",
+    "Száraz, hűvös helyen tárolandó!",
+    "A keresztszennyeződés lehetősége miatt minden termékünk nyomokban tartalmazhat bármilyen allergént, ezért termékeinket ételallergiával vagy allergén-intoleranciával élők kizárólag saját felelősségükre fogyaszthatják."
+   ]
+  },
+  "habkarika-kis-dobozban": {
+   "slug": "habkarika-kis-dobozban",
+   "title": "Habkarika kis dobozban",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/habkaika-kis-dobozban-2.png",
+   "sliceImage": null,
+   "price": "1.500 Ft/db",
+   "sizes": [],
+   "table": [
+    [
+     [
+      "Habkarika"
+     ]
+    ],
+    [
+     [
+      "Fehér",
+      "Összetevők: Kristálycukor, Tojásfehérje, Víz",
+      "Allergének: Tojás",
+      "Száraz, hűvös helyen tárolandó!",
+      "Tápérték tartalom/ 100g: Energia 1041 kJ/245 kcal; Zsír: 0g, Szénhidrát: 58g, amelyből cukrok: 58g; Fehérje: 2,1g; Só:0,09g."
+     ],
+     [
+      "Rózsaszín",
+      "Összetevők: Kristálycukor, Tojásfehérje, Víz, Színezék: piros kármin (kárminsav (E120), víz, propilénglikol, nátrium-hidroxid)",
+      "Allergének: Tojás",
+      "Száraz, hűvös helyen tárolandó!",
+      "Tápérték tartalom/ 100g: Energia 1041 kJ/245 kcal; Zsír: 0g, amelyből telített zsírsav 0g; Szénhidrát: 58g, amelyből cukrok: 58g; Fehérje: 2,1g; Só:0,09g."
+     ]
+    ]
+   ],
+   "body": [
+    "Jellegzetes karácsonyi termék.",
+    "Tojásfehérje főzött cukorsziruppal habbá verve és kiszárítva.",
+    "Fehér és rózsaszín színben.",
+    "Kb. 8 dkg",
+    "A keresztszennyeződés lehetősége miatt minden termékünk nyomokban tartalmazhat bármilyen allergént, ezért termékeinket ételallergiával vagy allergén-intoleranciával élők kizárólag saját felelősségükre fogyaszthatják."
+   ]
+  },
+  "habkarika-nagy-dobozban": {
+   "slug": "habkarika-nagy-dobozban",
+   "title": "Habkarika nagy dobozban",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/habkarika-dobozban.png",
+   "sliceImage": null,
+   "price": "2.500 Ft/db",
+   "sizes": [],
+   "table": [
+    [
+     [
+      "Habkarika"
+     ]
+    ],
+    [
+     [
+      "Fehér",
+      "Összetevők: Kristálycukor, Tojásfehérje, Víz",
+      "Allergének: Tojás",
+      "Száraz, hűvös helyen tárolandó!",
+      "Tápérték tartalom/ 100g: Energia 1041 kJ/245 kcal; Zsír: 0g, Szénhidrát: 58g, amelyből cukrok: 58g; Fehérje: 2,1g; Só:0,09g."
+     ],
+     [
+      "Rózsaszín",
+      "Összetevők: Kristálycukor, Tojásfehérje, Víz, Színezék: piros kármin (kárminsav (E120), víz, propilénglikol, nátrium-hidroxid)",
+      "Allergének: Tojás",
+      "Száraz, hűvös helyen tárolandó!",
+      "Tápérték tartalom/ 100g: Energia 1041 kJ/245 kcal; Zsír: 0g, amelyből telített zsírsav 0g; Szénhidrát: 58g, amelyből cukrok: 58g; Fehérje: 2,1g; Só:0,09g."
+     ]
+    ]
+   ],
+   "body": [
+    "Jellegzetes karácsonyi termék.",
+    "Tojásfehérje főzött cukorsziruppal habbá verve és kiszárítva.",
+    "Fehér és rózsaszín színben.",
+    "Kb. 20 dkg",
+    "A keresztszennyeződés lehetősége miatt minden termékünk nyomokban tartalmazhat bármilyen allergént, ezért termékeinket ételallergiával vagy allergén-intoleranciával élők kizárólag saját felelősségükre fogyaszthatják."
+   ]
+  },
+  "kis-csokolade-csizma-bonbonokkal-1": {
+   "slug": "kis-csokolade-csizma-bonbonokkal-1",
+   "title": "Florentin dobozban, kb. 50 dkg",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/50-dkg-florentin-dobozban-0.png",
+   "sliceImage": null,
+   "price": "5.000 Ft/db",
+   "sizes": [],
+   "body": [
+    "Mandulás, mogyorós, tejszínes, narancshéjas lágy karamell kisütve,\ntejcsokoládéba mártva.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "moszkauer-dobozban-kb-50-dkg-0": {
+   "slug": "moszkauer-dobozban-kb-50-dkg-0",
+   "title": "Moszkauer dobozban, kb. 50 dkg",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/50-dkg-moszi-dobozban-1.png",
+   "sliceImage": null,
+   "price": "5.000 Ft/db",
+   "sizes": [],
+   "body": [
+    "Diós, tejszínes, narancshéjas lágy karamell kisütve,\nétcsokoládéba mártva.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "kokuszcsok-dobozban-kb-50-dkg": {
+   "slug": "kokuszcsok-dobozban-kb-50-dkg",
+   "title": "Kókuszcsók dobozban, kb. 50 dkg",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/kokuszcsok-dobozban-0-0-0.png",
+   "sliceImage": null,
+   "price": "3.500 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Kókuszreszelék tojásfehérjével összefőzve, kisütve,\nfélig étcsokoládéba mártva."
+   ]
+  },
+  "moszkauer-florentin-dobozban-kb-60-dkg-0": {
+   "slug": "moszkauer-florentin-dobozban-kb-60-dkg-0",
+   "title": "Moszkauer, florentin dobozban kb. 60 dkg",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/moszi-florentin-kerek-doboz-nagyobb.png",
+   "sliceImage": null,
+   "price": "8.100 Ft/db",
+   "sizes": [],
+   "body": [
+    "Tartalma: moszkauer, florentin és pisztáciás tallér.",
+    "Florentin: Mandulás, mogyorós, tejszínes, narancshéjas lágy karamell kisütve, tejcsokoládéba mártva.",
+    "Moszkauer: Diós, tejszínes, narancshéjas lágy karamell kisütve, étcsokoládéba mártva.",
+    "Pisztáciás tallér: Pisztáciás, tejszínes, narancshéjas lágy karamell kisütve,fehércsokoládéba mártva.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "kerek-dobozos-makaron-1": {
+   "slug": "kerek-dobozos-makaron-1",
+   "title": "Kerek dobozos makaron",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/kerek-dobozos-makaron-0-0.png",
+   "sliceImage": null,
+   "price": "3.900 Ft/db",
+   "sizes": [],
+   "body": [
+    "Mandulaliszttel készült édes aprósütemény különböző ízekkel töltve, vegyesen dobozba csomagolva.",
+    "Kb. 15-18 darab van egy csomagban.",
+    "Ára: 3900 Ft/doboz"
+   ]
+  },
+  "puszedlik-dobozban-kb-70-dkg-0": {
+   "slug": "puszedlik-dobozban-kb-70-dkg-0",
+   "title": "Puszedlik dobozban kb. 70 dkg",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/vegyes-puszedli-teglalap-dobozban-sotetebb.png",
+   "sliceImage": null,
+   "price": "5.700 Ft/db",
+   "sizes": [],
+   "body": [
+    "Diós és mandulás puszedli dobozba csomagolva.",
+    "Diós puszedli: Dió tojásfehérjével, kristálycukorral és citromhéjjal resztelve, majd kisütve.",
+    "Mandulás puszedli: Darált mandula, dió, cukor tojásfehérjével összekeverve, szeletelt mandulában meghempergetve és kisütve, amaréna meggyel díszítve.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "puszedlik-dobozban-0": {
+   "slug": "puszedlik-dobozban-0",
+   "title": "Diós puszedli dobozban kb. 50 dkg",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/dios-puszedli-moszis-dobozban.png",
+   "sliceImage": null,
+   "price": "3.200 Ft/db",
+   "sizes": [],
+   "body": [
+    "Dió tojásfehérjével, kristálycukorral és citromhéjjal resztelve,\nmajd kisütve.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "edestea-sutemeny-dobozos": {
+   "slug": "edestea-sutemeny-dobozos",
+   "title": "Édestea sütemény dobozos",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/destea.png",
+   "sliceImage": null,
+   "price": "5.900 Ft/db",
+   "sizes": [],
+   "body": [
+    "Moszkauer, florentin, marcipános kocka, vaníliás néró.",
+    "Súlya: kb. 0,55 kg.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "vanilias-nero-dobozban-kb-35-dkg": {
+   "slug": "vanilias-nero-dobozban-kb-35-dkg",
+   "title": "Vaníliás néró dobozban kb. 35 dkg",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/vanilias-nero.png",
+   "sliceImage": null,
+   "price": "3.750 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Kevert omlós tészta, baracklekvárral töltve."
+   ]
+  },
+  "kis-dobozos-makaron-diszcsomagolasban-1": {
+   "slug": "kis-dobozos-makaron-diszcsomagolasban-1",
+   "title": "Marcipános kocka dobozban kb. 50 dkg",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/marcipanos-kocka-ami-a-honlapra-kell-photoshop-masolata-0.png",
+   "sliceImage": null,
+   "price": "3.650 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Marcipános-csokoládés teasütemény finom rumos és narancsos ízjegyekkel."
+   ]
+  },
+  "eperkrem-torta": {
+   "slug": "eperkrem-torta",
+   "title": "Eperkrém torta",
+   "category": "tortak",
+   "image": "/img/tejszines-eperkrem-torta-copy.png",
+   "sliceImage": "/img/tejszines-eperkrem-tortaszelet.png",
+   "price": "6.050 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "5.500 Ft"
+    },
+    {
+     "slices": "16",
+     "price": "11.200 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 12-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Hagyományos piskóta, 30% mirelit epertartalmú tejszínes\neperkrémmel töltve. Tejszínhabbal díszítve.",
+    "Jellegzetessége: üdén édes.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "brazil-diotorta": {
+   "slug": "brazil-diotorta",
+   "title": "Brazil diótorta",
+   "category": "tortak",
+   "image": "/img/brazildio-torta.png",
+   "sliceImage": "/img/brazildio-tortaszelet-2.png",
+   "price": "6.400 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "8.300 Ft"
+    },
+    {
+     "slices": "14",
+     "price": "14.100 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 14-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Diós piskóta csokoládéöntettel meglocsolva, tejszínes vaníliakrémmel töltve, darált dióval megszórva és körbeszórva, tejszínhabbal díszítve.",
+    "Szerdán 14 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 és 14 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "roppanos-mandulas-mokkatorta": {
+   "slug": "roppanos-mandulas-mokkatorta",
+   "title": "Roppanós mandulás mokkatorta",
+   "category": "tortak",
+   "image": "/img/mandulas-mokka-torta.png",
+   "sliceImage": "/img/mandulas-mokka-tortaszelet-0.png",
+   "price": "8.850 Ft/kg",
+   "sizes": [
+    {
+     "slices": "10",
+     "price": "11.500 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 12-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Mandulás, kávés vajkrémtorta roppanós lappal.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 10 szeletes méretben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "rumos-puncstorta-csak-felnotteknek": {
+   "slug": "rumos-puncstorta-csak-felnotteknek",
+   "title": "Rumos puncstorta - Csak felnőtteknek!",
+   "category": "tortak",
+   "image": "/img/puncs-csokivaljo.png",
+   "sliceImage": "/img/nincstortaszeletkep.png",
+   "price": "5.500 Ft/kg",
+   "sizes": [
+    {
+     "slices": "8",
+     "price": "6.600 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 10-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 10-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 10-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Vasárnap 10-15 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Csütörtök 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Jellemző: Klasszikus puncstorta rumos, enyhén narancsos jelleggel,\nteteje csokoládéval áthúzva.",
+    "Csak felnőtteknek ajánljuk!",
+    "Csütörtöktől vasárnapig 10 órától készítjük!",
+    "Általában azonnal megvásárolható 8 szeletes méretben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "teglalap-alaku-malnas-rizs-torta-csak-rendelesre": {
+   "slug": "teglalap-alaku-malnas-rizs-torta-csak-rendelesre",
+   "title": "Téglalap alakú málnás rizs torta - Csak rendelésre!",
+   "category": "tortak",
+   "image": "/img/malnas-rizs-005-0.png",
+   "sliceImage": "/img/malnas-rizses-szelet-1.png",
+   "sizes": [
+    {
+     "slices": "24",
+     "price": "26.700 Ft"
+    }
+   ],
+   "table": [
+    [
+     [
+      "24 szeletes"
+     ],
+     [
+      "26 700 Ft/db"
+     ]
+    ]
+   ],
+   "body": [
+    "Jellemző: Hagyományos piskótalapok között tejszínnel lazított tejberizs. Teteje málnával kirakva. Ajánlott tejberizst kedvelőknek!",
+    "Csak téglalap alakban készítjük!",
+    "Csak rendelésre készítjük 48 szeletesben, szerdán 12 órától, csütörtöktől vasárnapig 10 órától!",
+    "Rendelhető torta méretek és árak:",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "uj1-2": {
+   "slug": "uj1-2",
+   "title": "Téglalap alakú tiramisu torta - Csak rendelésre!",
+   "category": "tortak",
+   "image": "/img/tiramisu-004-0-0.png",
+   "sliceImage": "/img/tiramisu-szelet-1.png",
+   "sizes": [
+    {
+     "slices": "24",
+     "price": "25.300 Ft"
+    }
+   ],
+   "table": [
+    [
+     [
+      "24 szeletes"
+     ],
+     [
+      "25 300 Ft/db"
+     ]
+    ]
+   ],
+   "body": [
+    "Jellemző: Kávés-rumos öntettel meglocsolt piskóta, tejszínhabbal lazított sajtkrémmel összetöltve. Teteje kakaóporral megszórva.",
+    "Csak téglalap alakban készítjük!",
+    "Csak rendelésre készítjük 24 szeletesben, szerdán 14 órától, csütörtöktől vasárnapig 10 órától!",
+    "Rendelhető torta méretek és árak:",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Tortáink csak egészben rendelhetőek!",
+    "Felhívjuk Tisztelt Vendégeink figyelmét, hogy élelmiszerbiztonsági okokra hivatkozva hozott dobozba nem áll módunkban tortát csomagolni."
+   ]
+  },
+  "malnas-csokimousse-torta-szelet": {
+   "slug": "malnas-csokimousse-torta-szelet",
+   "title": "Málnás csokimousse torta szelet",
+   "category": "szeletek",
+   "image": "/img/malnas-csoki-mousse2-212.png",
+   "sliceImage": null,
+   "price": "1.160 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Málnás és csokoládés mousse krém, csokoládés piskótalapok közé töltve.",
+    "Élvezeti értéke a vásárlás napján ideális!",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 11 órától kapható!",
+    "Elvitelre: 1160 Ft/szelet",
+    "Helyszínen fogyasztva: 1360 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "pisztacias-csokimousse-szelet": {
+   "slug": "pisztacias-csokimousse-szelet",
+   "title": "Pisztáciás csokimousse szelet",
+   "category": "szeletek",
+   "image": "/img/daubner-08-25-7-1000px-0-213.png",
+   "sliceImage": null,
+   "price": "1.270 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Pisztáciás és csokoládés mousse krém málna réteggel, marcipánnal, csokoládés piskótalapok közé töltve.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 11 órától kapható!",
+    "Elvitelre: 1270 Ft/szelet",
+    "Helyszínen fogyasztva: 1470 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "e-80-torta-szelet-keddtol-vasarnapig-9-oratol-0": {
+   "slug": "e-80-torta-szelet-keddtol-vasarnapig-9-oratol-0",
+   "title": "E-80 torta szelet",
+   "category": "szeletek",
+   "image": "/img/e-80-tortaszelet-0-214.png",
+   "sliceImage": null,
+   "price": "1.160 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Kakaós piskóta, krémmarcipán, párizsi krém és kávés tejkrém összetöltve. Teteje kakaóporral leszórva.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 9 órától kapható!",
+    "Elvitelre: 1160 Ft/szelet",
+    "Helyszínen fogyasztva: 1360 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "malnas-turotorta-szelet": {
+   "slug": "malnas-turotorta-szelet",
+   "title": "Málnás túrótorta szelet",
+   "category": "szeletek",
+   "image": "/img/malnas-turo-tortaszelet-215.png",
+   "sliceImage": null,
+   "price": "1.100 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Hagyományos piskótalapok tejszínes túró krémmel töltve.\nTeteje málnával kirakva.",
+    "Szerdán 14 órától, csütörtöktől vasárnapig 9 órától kapható!",
+    "Elvitelre: 1100 Ft/szelet",
+    "Helyszínen fogyasztva: 1300 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "szedres-sarlott-torta-szelet": {
+   "slug": "szedres-sarlott-torta-szelet",
+   "title": "Szedres sarlott torta szelet",
+   "category": "szeletek",
+   "image": "/img/szedres-sarlott-tortaszelet-216.png",
+   "sliceImage": null,
+   "price": "1.060 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Kakaós piskóta tejszínes csokoládé krémmel töltve.\nTeteje szederrel kirakva.",
+    "Szerdán 14 órától, csütörtöktől vasárnapig 9 órától kapható!",
+    "Elvitelre: 1060 Ft/szelet",
+    "Helyszínen fogyasztva: 1260 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "triplacsokolade-torta-szelet": {
+   "slug": "triplacsokolade-torta-szelet",
+   "title": "Triplacsokoládé torta szelet",
+   "category": "szeletek",
+   "image": "/img/tripla-csokolade-tortaszelet-1-217.png",
+   "sliceImage": null,
+   "price": "1.160 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Fehér-, tej- és étcsokoládéval készült tejszínes torta szelet.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 9 órától kapható!",
+    "Elvitelre: 1160 Ft/szelet",
+    "Helyszínen fogyasztva: 1360 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "tejszines-eperkrem-0": {
+   "slug": "tejszines-eperkrem-0",
+   "title": "Eperkrém torta szelet",
+   "category": "szeletek",
+   "image": "/img/tejszines-eperkrem-tortaszelet-1-218.png",
+   "sliceImage": null,
+   "price": "940 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Hagyományos piskóta, 30% mirelit eper tartalmú tejszínes eperkrémmel töltve.",
+    "Tejszínhabbal díszítve.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 9 órától kapható!",
+    "Elvitelre: 940 Ft/szelet",
+    "Helyszínen fogyasztva: 1140 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "brazildio-torta-szelet-keddtol-vasarnapig-9-oratol-0": {
+   "slug": "brazildio-torta-szelet-keddtol-vasarnapig-9-oratol-0",
+   "title": "Brazildió torta szelet",
+   "category": "szeletek",
+   "image": "/img/brazildio-tortaszelet-1-219.png",
+   "sliceImage": null,
+   "price": "1.100 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Diós piskóta csokoládé öntettel meglocsolva, tejszínes vanília krémmel töltve, durvára darált dióval megszórva. Teteje tejszínhabbal díszítve.",
+    "Szerdán 14 órától, csütörtöktől vasárnapig 9 órától kapható!",
+    "Elvitelre: 1100 Ft/szelet",
+    "Helyszínen fogyasztva: 1300 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "oroszkrem-torta-szelet": {
+   "slug": "oroszkrem-torta-szelet",
+   "title": "Oroszkrém torta szelet",
+   "category": "szeletek",
+   "image": "/img/oroszkrem-tortaszelet-220.png",
+   "sliceImage": null,
+   "price": "940 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Hagyományos piskóta, tejszínes vanília krém, rummal, naranccsal, arany mazsolával dúsítva. Teteje tejszínhabbal díszítve.",
+    "Szerdán 12 órától, csütörtöktől vasárnapig 9 órától kapható!",
+    "Elvitelre: 940 Ft/szelet",
+    "Helyszínen fogyasztva: 1140 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "madartej-torta-szelet": {
+   "slug": "madartej-torta-szelet",
+   "title": "Madártej torta szelet",
+   "category": "szeletek",
+   "image": "/img/madartej-tortaszelet-221.png",
+   "sliceImage": null,
+   "price": "1.050 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Könnyű vaníliás krém, kardinális lapokba töltve.",
+    "Élvezeti értéke a vásárlás napján ideális!",
+    "Szerdán 13 órától, csütörtöktől vasárnapig 11 órától kapható!",
+    "Elvitelre: 1050 Ft/szelet",
+    "Helyszínen fogyasztva: 1250 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "malnas-madartej-torta-szelet": {
+   "slug": "malnas-madartej-torta-szelet",
+   "title": "Málnás madártej torta szelet",
+   "category": "szeletek",
+   "image": "/img/malnas-madartej-masolata-222.png",
+   "sliceImage": null,
+   "price": "1.100 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Könnyű vaníliás krém, málna betéttel, kardinális lapokba töltve.",
+    "Élvezeti értéke a vásárlás napján ideális!",
+    "Szerdán 13 órától, csütörtöktől vasárnapig 12 órától kapható!",
+    "Elvitelre: 1100 Ft/szelet",
+    "Helyszínen fogyasztva: 1300 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "gesztenye-pure": {
+   "slug": "gesztenye-pure",
+   "title": "Gesztenye püré",
+   "category": "szeletek",
+   "image": "/img/gesztenyepure-223.png",
+   "sliceImage": null,
+   "price": "1.200 Ft/db",
+   "sizes": [],
+   "body": [
+    "Rumos gesztenyemassza tejszínhabbal.",
+    "Ára elvitelkor: 1200 Ft/db",
+    "Helyszínen fogyasztva: 1400 Ft/db",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "madartej-0": {
+   "slug": "madartej-0",
+   "title": "Madártej -tálkás",
+   "category": "szeletek",
+   "image": "/img/24-224.png",
+   "sliceImage": null,
+   "price": "1.450 Ft/db",
+   "sizes": [],
+   "body": [
+    "Vaníliás sodóban főtt tojáshabok úszkálnak.",
+    "Élvezeti értéke a vásárlás napján ideális!",
+    "Csütörtöktől vasárnapig 10 órától kapható!",
+    "Ára elvitelkor: 1450 Ft/db",
+    "Helyszínen fogyasztva: 1650 Ft/db"
+   ]
+  },
+  "somloi-galuska": {
+   "slug": "somloi-galuska",
+   "title": "Somlói galuska",
+   "category": "szeletek",
+   "image": "/img/somloigaluska-0-225.png",
+   "sliceImage": null,
+   "price": "1.600 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Három féle piskóta lap, rumos, mazsolás sziruppal meglocsolva. Tejszínes sárgakrémmel összetöltve, rétegenként dióval és kakaóporral megszórva. Csoki öntettel és tejszínhabbal díszítve.",
+    "Szerdán 14 órától, csütörtöktől vasárnapig 9 órától kapható!",
+    "Elvitelre: 1600 Ft/szelet",
+    "Helyszínen fogyasztva: 1800 Ft/szelet",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "narancsos-truffel-parfetorta-csoki-kandirozott-narancshej": {
+   "slug": "narancsos-truffel-parfetorta-csoki-kandirozott-narancshej",
+   "title": "Narancsos trüffel parfétorta: csoki-kandírozott narancshéj",
+   "category": "parfetortak",
+   "image": "/img/narancsos-truffel-kerek-parfetorta-0.png",
+   "sliceImage": "/img/11-0.png",
+   "price": "4.400 Ft/kg",
+   "sizes": [
+    {
+     "slices": "6",
+     "price": "6.200 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Csokoládé parfé kandírozott narancshéjjal dúsítva,",
+    "friss naranccsal díszítve.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 6 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni.",
+    "Az előírásoknak megfelelően, a déli gyümölcsöket héj nélkül tudjuk rárakni a tortára."
+   ]
+  },
+  "parfe-bomba-csokolade-eper": {
+   "slug": "parfe-bomba-csokolade-eper",
+   "title": "Parfé bomba: csokoládé-eper",
+   "category": "parfetortak",
+   "image": "/img/rozsaszin-makaronos-0-masolata.png",
+   "sliceImage": "/img/4-1.png",
+   "price": "4.450 Ft/kg",
+   "sizes": [
+    {
+     "slices": "4",
+     "price": "3.600 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Csokoládé és eper parfé rétegezve.",
+    "Makaronnal és tejszínhabbal díszítve.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 4 szeletesben.",
+    "A tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni."
+   ]
+  },
+  "sacher-parfetorta-csoki-parfe-piskota-barackdzsem": {
+   "slug": "sacher-parfetorta-csoki-parfe-piskota-barackdzsem",
+   "title": "Sacher parfétorta: csoki parfé-piskóta-barackdzsem",
+   "category": "parfetortak",
+   "image": "/img/sacher-kerek-parfetorta.png",
+   "sliceImage": "/img/sacher-parfe-0.png",
+   "price": "4.450 Ft/kg",
+   "sizes": [
+    {
+     "slices": "6",
+     "price": "5.400 Ft"
+    }
+   ],
+   "pickup": [
+    {
+     "order": "Szerda",
+     "pickup": "Csütörtök 9-18 óra között"
+    },
+    {
+     "order": "Csütörtök",
+     "pickup": "Péntek 9-18 óra között"
+    },
+    {
+     "order": "Péntek",
+     "pickup": "Szombat 9-18 óra között"
+    },
+    {
+     "order": "Szombat",
+     "pickup": "Szerda 10-18 óra között"
+    },
+    {
+     "order": "Vasárnap",
+     "pickup": "Szerda 10-18 óra között"
+    }
+   ],
+   "body": [
+    "Csokoládé parfé és csokoládé öntet, sacher piskóta és barackdzsemmel rétegezve.",
+    "Tejszínhabbal, csoki pasztillával és sárgabarack befőttel díszítve.",
+    "Élvezeti értéke lágy állapotban a legjobb!",
+    "ÜNNEPI TÁJÉKOZTATÓ",
+    "Karácsonyi időszakban (november 27-től) parfétortáinkra rendelést nem tudunk felvenni.",
+    "Parfétortáink folyamatosan készülnek, ezért kérjük, tekintsék meg cukrászdánk napi kínálatát!",
+    "Köszönjük megértésüket!",
+    "Általában azonnal megvásárolható 6 szeletesben.",
+    "Tortáinkat frissen készítjük, így átmeneti készlethiány előfordulhat.",
+    "Kérjük, rendeljék meg személyesen, telefonon vagy e-mailben!",
+    "E-mailes rendelés esetén kérjük vegyék figyelembe, hogy a rendelés dátumának az a nap számít, amikor a beérkezett e-mailt feldolgozzuk. Hétfőn és kedden üzletünk zárva tart, ezért ezeken a napokon rendeléseket nem rögzítünk.",
+    "Elérhetőségeinket [itt](/elerhetosegek) tudják megtekinteni."
+   ]
+  },
+  "gesztenyes-narancsos-kifli": {
+   "slug": "gesztenyes-narancsos-kifli",
+   "title": "Gesztenyés narancsos kifli",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/pozsonyi-kifli-makos-0.png",
+   "sliceImage": null,
+   "price": "840 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Omlós beigli tészta gesztenyével és kandírozott narancshéjjal töltve.",
+    "Helyszínen fogyasztva: 1040 Ft/db"
+   ]
+  },
+  "makos-kifli": {
+   "slug": "makos-kifli",
+   "title": "Mákos kifli",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/fernandel.png",
+   "sliceImage": null,
+   "price": "800 Ft/db",
+   "sizes": [],
+   "body": [
+    "Jellemző: Omlós tészta mákos töltelékkel.",
+    "Helyszínen fogyasztva: 1000 Ft/db"
+   ]
+  },
+  "mini-csokis-gyumolcskenyer": {
+   "slug": "mini-csokis-gyumolcskenyer",
+   "title": "Mini csokis gyümölcskenyér",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/3dbmini-gyumolcskenyer3-0.png",
+   "sliceImage": null,
+   "price": "690 Ft/db",
+   "sizes": [],
+   "body": [
+    "Kevert omlós tészta aszalt gyümölcsökkel dúsítva, csokolédéval áthúzva.",
+    "Elvitelre: 690 Ft/db",
+    "Helyszínen fogyasztva: 890 Ft/db",
+    "Rendelést nem tudunk felvenni, megvásárolható üzletünkben a készlet erejéig!"
+   ]
+  },
+  "mandulas-puszedli-diszcsomagolasban-0": {
+   "slug": "mandulas-puszedli-diszcsomagolasban-0",
+   "title": "Mandulás puszedli díszcsomagolásban",
+   "category": "edes-sutodei-termekek",
+   "image": "/img/12-es-0.png",
+   "sliceImage": null,
+   "sizes": [],
+   "body": [
+    "Mandulás puszedli ára:",
+    "[http://daubnercukraszda.hu/content/mandulas-puszedli](/termek/mandulas-puszedli)",
+    "Díszcsomagolás ára: 200 Ft"
+   ]
+  },
+  "bonbon-csokolade-kagyloban-0": {
+   "slug": "bonbon-csokolade-kagyloban-0",
+   "title": "Pisztáciás tallér celofán zacskóban kb. 25 dkg",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/pisztacias-taller-celofanban-25-dkg-0.png",
+   "sliceImage": null,
+   "price": "3.250 Ft/db",
+   "sizes": [],
+   "body": [
+    "Pisztáciás, tejszínes, narancshéjas lágy karamell kisütve,\nfehércsokoládéba mártva.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "florentin-celofan-zacskoban-kb-25-dkg-0": {
+   "slug": "florentin-celofan-zacskoban-kb-25-dkg-0",
+   "title": "Florentin celofán zacskóban kb. 25 dkg",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/florentin-25-dkg-honlapra-0.png",
+   "sliceImage": null,
+   "price": "2.500 Ft/db",
+   "sizes": [],
+   "body": [
+    "Mandulás, mogyorós, tejszínes, narancshéjas lágy karamell kisütve,\ntejcsokoládéba mártva.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "moszkauer-celofan-zacskoban-kb-25-dkg-0": {
+   "slug": "moszkauer-celofan-zacskoban-kb-25-dkg-0",
+   "title": "Moszkauer celofán zacskóban kb. 25 dkg",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/moszkauer-honalpra-25-dkg-0.png",
+   "sliceImage": null,
+   "price": "2.500 Ft/db",
+   "sizes": [],
+   "body": [
+    "Diós, tejszínes, narancshéjas lágy karamell kisütve,\nétcsokoládéba mártva.",
+    "Felhívjuk szíves figyelmüket, hogy az igen gondos előkészítés mellett is előfordulhat, hogy a csonthéjas gyümölcsöket tartalmazó termékeink csonthéjat tartalmazhatnak!"
+   ]
+  },
+  "kakaos-mogyorokrem-cukros": {
+   "slug": "kakaos-mogyorokrem-cukros",
+   "title": "Kakaós mogyorókrém cukros",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/mogyorokremcukros-350g-masolata2-1-0.png",
+   "sliceImage": null,
+   "price": "2.090 Ft/db",
+   "sizes": [],
+   "body": [
+    "Kakaós mogyorókrém 25% mogyoró tartalommal, 350 grammos kiszerelésben.",
+    "Palacsintához ajánljuk!"
+   ]
+  },
+  "kakaos-mogyorokrem-edesitoszerrel": {
+   "slug": "kakaos-mogyorokrem-edesitoszerrel",
+   "title": "Kakaós mogyorókrém édesítőszerrel",
+   "category": "diszdobozos-edessegek",
+   "image": "/img/mogyorokrem2-0-edesitos-0.png",
+   "sliceImage": null,
+   "price": "2.200 Ft/db",
+   "sizes": [],
+   "body": [
+    "Kakaós mogyorókrém édesítőszerrel, 25 % mogyoró tartalommal,",
+    "350 grammos kiszerelésben.",
+    "\"Nagyobb mennyiségben fogyasztása hashajtó hatású!\""
+   ]
+  }
+ },
+ "kiegeszitok": [
+  "Torta díszek\nMarcipán \"Boldog születésnapot\" kis tábla\n400 Ft\nMarcipán \"Boldog születésnapot\" nagy tábla\n500 Ft\nMarcipán \"Boldog névnapot\" nagy tábla\n500 Ft\nSzálas gyertya\n30 Ft\nSzámos gyertya\n60 Ft\nMarcipán figura zacskós\n1350 Ft\nMarcipán figura dobozos\n2150 Ft\nMarcipán figura autó\n2150 Ft\nMarcipán figura motor, tank, traktor\n2900 Ft\nMarcipán repülő, labda\n1300 Ft\nMarcipán nászpár kicsi\n2900 Ft\nMarcipán nászpár nagy\n4000 Ft\nMarcipán rózsa kicsi\n900 Ft\nFelhívjuk kedves Vendégeink figyelmét, hogy a marcipánból készült termékeink díszek, amelyek fogyaszthatóak, de élvezeti értékük nincsen!",
+  "Kávék\nBármelyik kávénk kérhető koffeinmentes változatban is.\nEspresso\n550 Ft\nEspresso tejszínhabbal\n800 Ft\nHosszú kávé\n550 Ft\nCappuccino\n650 Ft\nCappuccino tejszínhabbal\n900 Ft\nLatte macchiato\n750 Ft\nTejes kávé\n700 Ft\nItalok\nÁsványvíz Szentkirályi 0,5 l-es (szénsavas vagy mentes)\n350 Ft\nÁsványvíz Theodora 0,5 l-es (szénsavas vagy mentes)\n350 Ft\nTea\n550 Ft\nKiegészítők\nKis szatyor\n40 Ft\nNagy szatyor\n50 Ft"
+ ]
+}

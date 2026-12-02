@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Daubner Cukrászda – új weboldal
 
-## Getting Started
-
-First, run the development server:
+Next.js 16 (App Router), TypeScript, GSAP + ScrollTrigger, Lenis.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tartalom
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Minden szöveg és kép a régi daubnercukraszda.hu oldalról származik.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/data/catalog.json`: kategóriák, termékek, árak, szeletméretek, átvételi táblázatok, összetevők (gépi kinyerés)
+- `src/data/pages.json`: szaloncukrok, tekercsek, panaszkezelési szabályzat (gépi kinyerés)
+- `src/data/site.ts`: elérhetőségek, nyitvatartás, ünnepi időpontok, lábléc, valamint a régi oldalon csak képként szereplő plakátok (ünnepi rendelési információk, parkolási szabályzat) átírt szövege. Az árak és dátumok változásakor ezt a fájlt kell szerkeszteni.
+- `public/img/`: a régi oldal képei
 
-## Learn More
+### Újrakinyerés a régi oldalról
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+python3 scripts/crawl.py ./_scrape                     # letöltés (oldalak + képek)
+python3 scripts/extract.py ./_scrape .                 # catalog.json + public/img
+python3 scripts/clean_images.py                        # fehér háttér / pára eltávolítása
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Dizájn
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+„A szelet keresztmetszete”: a paletta a pisztáciás csokimousse-szelet rétegeiből jön
+(pisztácia `#a8b86b`, málna `#b3203f`, kakaó `#3a1d16`, marcipán `#f2d9b8`).
+Betűk: Yeseva One (címek) és Hanken Grotesk (szöveg).

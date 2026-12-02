@@ -1,0 +1,379 @@
+.notice {
+  background: var(--tinta);
+  color: var(--rozsa);
+  font-size: var(--step--1);
+}
+:global(html[data-menu-open]) .notice {
+  display: none;
+}
+.noticeInner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1.25rem;
+  justify-content: space-between;
+  padding-block: 0.45rem;
+}
+.noticeInner strong {
+  font-weight: 600;
+  color: var(--majolika-2);
+}
+.noticeLink a {
+  color: var(--majolika-2);
+}
+.noticeLink :focus-visible {
+  outline-color: var(--majolika);
+}
+
+/* ---------- a bolt homlokzata: zöld sáv + napellenző ---------- */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--zsolnay);
+  color: var(--habcsok);
+}
+.bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  min-height: 4.25rem;
+}
+
+/* a cégtábla lelóg a napellenző elé */
+.logo {
+  flex: none;
+  align-self: flex-start;
+  position: relative;
+  z-index: 3;
+  width: 9.5rem;
+  height: 4.25rem;
+}
+.plaque {
+  position: absolute;
+  top: 0.45rem;
+  left: 0;
+  width: 100%;
+  padding: 0.85rem 0.8rem 0.7rem;
+  background: var(--rozsa);
+  border-radius: 48% 48% 10px 10px / 34% 34% 10px 10px;
+  box-shadow:
+    inset 0 0 0 3px var(--rozsa),
+    inset 0 0 0 4.5px var(--rez),
+    0 14px 24px -14px rgb(0 0 0 / 0.55);
+  transition: transform 0.45s var(--ease-out);
+  transform-origin: 50% 0;
+}
+.plaque img {
+  width: 100%;
+  height: auto;
+}
+.header[data-rolled] .plaque {
+  transform: scale(0.82) translateY(-0.2rem);
+}
+.logo:hover .plaque {
+  transform: rotate(-2deg);
+}
+
+.awning {
+  --stripe: 34px;
+  height: 44px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--habcsok) 0 var(--stripe),
+    var(--meggy) var(--stripe) calc(var(--stripe) * 2)
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - 17px) no-repeat,
+    radial-gradient(circle at 50% 0, #000 16.5px, transparent 17px) 0 100% / var(--stripe) 17px repeat-x;
+  mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - 17px) no-repeat,
+    radial-gradient(circle at 50% 0, #000 16.5px, transparent 17px) 0 100% / var(--stripe) 17px repeat-x;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  transform-origin: 50% 0;
+  filter: drop-shadow(0 6px 5px rgb(0 0 0 / 0.18));
+  transition: transform 0.45s var(--ease-out);
+  pointer-events: none;
+}
+.header[data-rolled] .awning {
+  transform: scaleY(0.62);
+}
+
+.nav {
+  margin-left: auto;
+}
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.1rem;
+}
+.top,
+.groupBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font: inherit;
+  font-size: 0.96rem;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0.5rem 0.5rem;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  border-radius: 6px;
+}
+.top:hover,
+.groupBtn:hover,
+.group[data-open] .groupBtn {
+  color: var(--majolika-2);
+}
+.top[aria-current="page"] {
+  color: var(--majolika);
+  text-decoration: underline;
+  text-decoration-style: wavy;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.35em;
+}
+.groupBtn svg {
+  transition: transform 0.2s;
+}
+.group[data-open] .groupBtn svg {
+  transform: rotate(180deg);
+}
+.header :focus-visible {
+  outline-color: var(--majolika);
+}
+
+.group {
+  position: relative;
+}
+/* legördülő: egy darab tortapapír */
+.sub {
+  position: absolute;
+  top: calc(100% + 0.35rem);
+  left: 50%;
+  min-width: 15rem;
+  max-width: 22rem;
+  list-style: none;
+  margin: 0;
+  padding: 0.9rem 0.6rem 1.1rem;
+  background: var(--habcsok);
+  color: var(--tinta);
+  border-radius: 4px;
+  box-shadow: 0 22px 40px -20px rgb(0 0 0 / 0.55);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, 8px) rotate(-1deg);
+  transition: opacity 0.18s, transform 0.3s var(--ease-out), visibility 0.18s;
+  z-index: 5;
+}
+.sub::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -9px;
+  height: 10px;
+  background: radial-gradient(circle at 50% 0, var(--habcsok) 8.5px, transparent 9px) 0 0 / 18px 10px repeat-x;
+}
+.group[data-open] .sub,
+.group:focus-within .sub {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0) rotate(0);
+}
+.sub a {
+  display: block;
+  padding: 0.5rem 0.8rem;
+  border-radius: 4px;
+  text-decoration: none;
+  line-height: 1.3;
+}
+.sub a:hover {
+  background: var(--rozsa);
+  color: var(--meggy);
+}
+.sub a[aria-current="page"] {
+  color: var(--meggy);
+}
+.sub :focus-visible {
+  outline-color: var(--meggy);
+}
+
+.phone {
+  flex: none;
+  font-variant-numeric: tabular-nums lining-nums;
+  text-decoration: none;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.95rem;
+  border-radius: 999px;
+  background: var(--majolika);
+  color: var(--tinta);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.phone:hover {
+  background: var(--majolika-2);
+}
+
+.burger {
+  display: none;
+  margin-left: auto;
+  width: 3rem;
+  height: 3rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--majolika);
+  color: var(--tinta);
+  cursor: pointer;
+  place-items: center;
+}
+.burgerLines,
+.burgerLines::before,
+.burgerLines::after {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 2px;
+  transition: transform 0.3s var(--ease-out), background-color 0.2s;
+}
+.burgerLines {
+  position: relative;
+}
+.burgerLines::before,
+.burgerLines::after {
+  content: "";
+  position: absolute;
+  left: 0;
+}
+.burgerLines::before {
+  top: -6px;
+}
+.burgerLines::after {
+  top: 6px;
+}
+.burgerLines[data-open] {
+  background: transparent;
+}
+.burgerLines[data-open]::before {
+  transform: translateY(6px) rotate(45deg);
+}
+.burgerLines[data-open]::after {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+/* mobil fiók: rendezett lista a napellenző alatt */
+.drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  padding-top: calc(4.25rem + 44px + 1rem);
+  padding-bottom: 2.5rem;
+  background: var(--zsolnay);
+  color: var(--habcsok);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  visibility: hidden;
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 0.6s cubic-bezier(0.76, 0, 0.24, 1), visibility 0s linear 0.6s;
+}
+.drawer[data-open] {
+  visibility: visible;
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 0.65s cubic-bezier(0.76, 0, 0.24, 1), visibility 0s;
+}
+/* a csoportok lépcsőzetesen úsznak be */
+.drawerGroup,
+.drawerContact {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.3s, transform 0.3s;
+}
+.drawer[data-open] .drawerGroup,
+.drawer[data-open] .drawerContact {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.6s var(--ease-out), transform 0.8s var(--ease-out);
+  transition-delay: calc(0.25s + var(--i, 0) * 0.06s);
+}
+@media (prefers-reduced-motion: reduce) {
+  .drawer,
+  .drawer[data-open] {
+    clip-path: none;
+  }
+}
+.drawerNav {
+  display: grid;
+  gap: 1.75rem;
+}
+.drawerLabel {
+  margin: 0 0 0.35rem;
+  font-size: 0.85rem;
+  color: rgb(245 224 218 / 0.6);
+}
+.drawerGroup ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid rgb(255 255 255 / 0.12);
+}
+.drawerGroup li {
+  border-bottom: 1px solid rgb(255 255 255 / 0.12);
+}
+.drawerGroup li a {
+  display: block;
+  padding: 0.8rem 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  text-decoration: none;
+}
+.drawerGroup li a[aria-current="page"] {
+  color: var(--majolika);
+}
+.drawerContact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-top: 0.5rem;
+}
+.drawerContact a {
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.08);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 1440px) {
+  .phone {
+    display: none;
+  }
+}
+@media (max-width: 1180px) {
+  .nav {
+    display: none;
+  }
+  .burger {
+    display: grid;
+  }
+}
+@media (max-width: 640px) {
+  .noticeLink {
+    display: none;
+  }
+  .logo {
+    width: 8rem;
+  }
+}

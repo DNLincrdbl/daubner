@@ -1,0 +1,177 @@
+.root {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+.tray {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+.pick {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  display: grid;
+  justify-items: center;
+  gap: 0.25rem;
+  padding: 0.75rem 0.25rem 0.9rem;
+  min-width: 0;
+  border-radius: 24px;
+  transition: background-color 0.2s;
+}
+.pick:hover {
+  background: rgb(246 236 214 / 0.07);
+}
+.pick[aria-pressed="true"] {
+  background: var(--kakao-2);
+  box-shadow: inset 0 0 0 2px var(--marcipan);
+}
+.pick:focus-visible {
+  outline-color: var(--marcipan);
+}
+.candyStack,
+.bigStack {
+  position: relative;
+  display: block;
+  max-width: 100%;
+}
+.candyStack {
+  width: clamp(5rem, 12vw, 8.5rem);
+}
+.candy {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.5s var(--ease-out);
+  filter: drop-shadow(0 6px 6px rgb(58 29 22 / 0.18));
+}
+.candyBack {
+  position: absolute;
+  inset: 0;
+  transform: translate(10%, -14%) rotate(-12deg) scale(0.9);
+  z-index: -1;
+}
+.pick:hover .candy:not(.candyBack) {
+  transform: rotate(-8deg) scale(1.05);
+}
+.pick[aria-pressed="true"] .candy:not(.candyBack) {
+  animation: twist 0.7s var(--ease-out);
+}
+@keyframes twist {
+  0% {
+    transform: rotate(0) scaleX(1);
+  }
+  35% {
+    transform: rotate(-14deg) scaleX(0.82);
+  }
+  70% {
+    transform: rotate(6deg) scaleX(1.06);
+  }
+  100% {
+    transform: rotate(0) scaleX(1);
+  }
+}
+.pickName {
+  font-weight: 600;
+  font-size: var(--step--1);
+  text-align: center;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.detail {
+  background: var(--vanilia);
+  color: var(--kakao);
+  border-radius: 32px;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  animation: rise 0.45s var(--ease-out);
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.detailHead {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: clamp(1rem, 3vw, 2rem);
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.big {
+  width: clamp(8rem, 22vw, 14rem);
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 12px 12px rgb(58 29 22 / 0.2));
+}
+.bigBack {
+  position: absolute;
+  inset: 0;
+  transform: translate(12%, -18%) rotate(-10deg) scale(0.92);
+  z-index: -1;
+}
+.bigStack {
+  isolation: isolate;
+}
+.name {
+  font-size: var(--step-3);
+  color: var(--malna);
+}
+.wrapper {
+  margin: 0.4rem 0 0.2rem;
+  font-style: italic;
+}
+.price {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  font-weight: 700;
+  font-size: var(--step-1);
+  margin: 0;
+}
+.note {
+  font-size: var(--step--1);
+  background: var(--malna);
+  color: var(--vanilia);
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+}
+.facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 2rem;
+  margin: 0;
+}
+.facts dt {
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+.facts dd {
+  margin: 0;
+  font-size: var(--step--1);
+  line-height: 1.55;
+}
+.facts div:first-child {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 700px) {
+  .tray {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .facts {
+    grid-template-columns: 1fr;
+  }
+  .detailHead {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .name {
+    font-size: var(--step-2);
+  }
+}

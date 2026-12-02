@@ -1,0 +1,246 @@
+{
+ "szaloncukrok": {
+  "intro": [
+   "Kedves Vásárlóink!",
+   "Kérjük, hogy karácsonyi rendeléseiket szíveskedjenek mielőbb leadni.",
+   "Rendelhetőek:",
+   "- telefonon, e-mailben vagy személyesen: előleg fizetése nélkül adható le rendelés, legkésőbb december 20-ai átvétellel.\n- December 21-22. Személyes, teljes összegű kifizetés esetén még tudunk rendelést rögzíteni.",
+   "5 kg-ot meghaladó rendelés esetén a fizetés átutalással történik. A fizetéshez díjbekérőt állítunk ki, amelynek elkészítéséhez kérjük adják meg az alábbi adatokat:\n- Magánszemélyek esetén: név, postai cím, telefonszám\n- Cégek esetén: cégnév, székhely és a számlázáshoz szükséges adatok"
+  ],
+  "allergyNote": "A keresztszennyeződés lehetősége miatt minden termékünk nyomokban tartalmazhat bármilyen allergént, ezért termékeinket ételallergiával vagy allergén-intoleranciával élők kizárólag saját felelősségükre fogyaszthatják.",
+  "candies": [
+   {
+    "name": "Marcipán-narancsos szaloncukor fehércsokoládéval",
+    "wrapper": "narancs színű csomagolásban",
+    "price": "1150 Ft/10 dkg",
+    "ingredients": "Marcipán 56% (mandula 52%, cukor, víz, invert cukorszirup, etanol), Fehércsokoládé 30% (cukor, kakaóvaj, tejpor, emulgeálószer: szójalecitin, vaníliakivonat), Kristálycukor, Víz, Narancs 3,3%. Kakaóvaj-tartalom a fehércsokoládéban legalább 30%.",
+    "allergens": "Mandula, Tej, Szójabab.",
+    "traces": "dióféléket (dió, mogyoró, pisztácia).",
+    "nutrition": "Energia 1906 kJ/470 kcal; Zsír: 28g, amelyből telített zsírsavak: 8g; Szénhidrát: 45g, amelyből cukrok: 45g; Fehérje: 8,5g; Só:0,07g"
+   },
+   {
+    "name": "Marcipános szaloncukor étcsokoládéval",
+    "wrapper": "arany színű csomagolásban",
+    "price": "1150 Ft/10 dkg",
+    "ingredients": "Marcipán 82,4% (mandula 52%, cukor, víz, invert cukorszirup, ethanon), Étcsokoládé 17,6% (Kakaómassza, cukor, kakaóvaj, vaníliakivonat, emulgeálószer (E322 – szója). Kakaó szárazanyag tartalom az étcsokoládéban legalább 72%.",
+    "allergens": "Mandula, Szójabab.",
+    "traces": "tej, diófélék(dió, mogyoró, pisztácia).",
+    "nutrition": "Energia 1978 kJ/495 kcal; Zsír: 32g, amelyből telített zsírsavak: 6,4g; Szénhidrát: 37g, amelyből cukrok: 36g; Fehérje: 11g; Só:0g"
+   },
+   {
+    "name": "Tojáslikőrös szaloncukor étcsokoládéval",
+    "wrapper": "bézs vagy türkiz színű csomagolásban",
+    "note": "Alkoholt tartalmaz!",
+    "price": "1300 Ft/10 dkg",
+    "ingredients": "Étcsokoládé 60% (Kakaómassza, cukor, kakaóvaj, vaníliakivonat, emulgeálószer (E322 - szója), Fehércsokoládé 18,5% (cukor, kakaóvaj, tejpor, emulgeálószer: szójalecitin, vaníliakivonat), Tojáslikőr paszta 11,5% (marsala bor (tartósítószer: kén-dioxid), cukor, víz, tojássárgájapor, alkohol, tojásfehérjepor, színezékek (karamell E150a, karotinok, kurkuma), aromák), Tejszín (tejszín, stabilizátor E407), Vodka (víz, gabonapárlat). Kakaó szárazanyag tartalom az étcsokoládéban legalább 72%.",
+    "allergens": "Szójabab, Tej, Tojás, Kén-dioxid. Alkoholt tartalmaz!",
+    "traces": "dióféléket (dió, mogyoró, mandula, pisztácia).",
+    "nutrition": "Energia 2177 kJ/524 kcal; Zsír: 37g, amelyből telített zsírsavak: 22g; Szénhidrát: 34g, amelyből cukrok: 29g; Fehérje: 6,8g; Só:0,12g."
+   },
+   {
+    "name": "Pisztáciás szaloncukor fehércsokoládéval",
+    "wrapper": "zöld színű csomagolásban",
+    "price": "1600 Ft/10 dkg",
+    "ingredients": "Fehércsokoládé 65,5% (cukor,kakaóvaj,tejpor, emulgeálószer: szójalecitin, vaníliakivonat), Pisztácia 34,2%, emulgeálószer: Napraforgó lecitin, Só (nátrium-klorid, csomósodást gátló anyag: nátrium-ferrocianid (E535)). Kakaóvaj-tartalom a fehércsokoládéban legalább 30%.",
+    "allergens": "Pisztácia, Tej, Szójabab.",
+    "traces": "dióféléket (dió, mogyoró, mandula).",
+    "nutrition": "Energia 2386 kJ/574 kcal; Zsír: 41g, amelyből telített zsírsavak: 16g; Szénhidrát: 40g, amelyből cukrok: 37g; Fehérje: 11g; Só:0,18g."
+   },
+   {
+    "name": "Mogyorós szaloncukor tejcsokoládéval",
+    "wrapper": "piros színű csomagolásban",
+    "price": "1290 Ft/10 dkg",
+    "ingredients": "Tejcsokoládé 59,1% (cukor, kakaómassza, tejpor, kakaóvaj, emulgeálószer: szójalecitin,vaniliakivonat), Törökmogyoró 27,3%, Fehércsokoládé 13,6% (cukor, kakaóvaj, tejpor, emulgeálószer: szójalecitin, vaníliakivonat). Kakaó szárazanyag tartalom a tejcsokoládéban legalább 35%. Kakaóvaj-tartalom a fehércsokoládéban legalább 30%.",
+    "allergens": "Törökmogyoró, Tej, Szójabab.",
+    "traces": "diófélék (dió, mandula, pisztácia), földimogyoró, glutén.",
+    "nutrition": "Energia 2454 kJ/587 kcal; Zsír: 44g, amelyből telített zsírsavak: 18g; Szénhidrát: 42g, amelyből cukrok: 37g; Fehérje: 9,3 g; Só:0,15g."
+   },
+   {
+    "name": "Kávés szaloncukor fehércsokoládéval",
+    "wrapper": "barna színű csomagolásban",
+    "price": "1290 Ft/10 dkg",
+    "ingredients": "Fehércsokoládé 65,5% (cukor, kakaóvaj, tejpor, emulgeálószer: szójalecitin, vaníliakivonat), Tejcsokoládé (cukor, kakaómassza, tejpor, kakaóvaj), emulgeálószer: szójalecitin, vaníliakivonat), Vaj, Kávé 5,5%, Tejpor zsíros, Kristálycukor, Kókuszzsír. Kakaóvaj-tartalom a fehércsokoládéban legalább 30%. Kakaó szárazanyag tartalom a tejcsokoládéban legalább 35%.",
+    "allergens": "Tej, Szójabab.",
+    "traces": "diófélék (dió, mogyoró, mandula, pisztácia), földimogyoró, glutén.",
+    "nutrition": "Energia 2318 kJ/563 kcal; Zsír: 37g, amelyből telített zsírsavak: 23g; Szénhidrát: 48g, amelyből cukrok: 47g; Rost: 1,9g, Fehérje: 6,6g; Só:0,21g."
+   },
+   {
+    "name": "Kókuszos szaloncukor fehércsokoládéval",
+    "wrapper": "kék színű csomagolásban",
+    "price": "1100 Ft/10 dkg",
+    "ingredients": "Fehércsokoládé 54,5% (cukor, kakaóvaj, tejpor, emulgeálószer: szójalecitin, vaníliakivonat), Kókuszreszelék 33% (kókuszreszelék, tartósítószer: kén-dioxid), tejpor zsíros, Kristálycukor, emulgeálószer: Napraforgó lecitin, Kókuszaroma (aromaanyagok). Kakaóvaj-tartalom a fehércsokoládéban legalább 30%",
+    "allergens": "Tej, Szójabab, kén-dioxid.",
+    "traces": "diófélék (dió, mogyoró, mandula, pisztácia).",
+    "nutrition": "Energia 2476 kJ/593 kcal; Zsír: 44g, amelyből telített zsírsavak: 33g; Szénhidrát: 45g, amelyből cukrok: 39g; Fehérje: 7,7g; Só:0,17g."
+   },
+   {
+    "name": "Málnás szaloncukor tejcsokoládéval",
+    "wrapper": "rózsaszín csomagolásban",
+    "price": "1150 Ft/10 dkg",
+    "ingredients": "Tejcsokoládé 50% (cukor, kakaómassza, tejpor, kakaóvaj, citromsav, emulgeálószer: szójalecitin, vaníliakivonat), Fehércsokoládé (cukor, kakaóvaj, tejpor, emulgeálószer: szójalecitin, vaníliakivonat), Vaj, Liofilizált málna (fagyasztva szárított málna 100%), Kókuszzsír. Kakaó szárazanyag tartalom a tejcsokoládéban legalább 35%. Kakaóvaj-tartalom a fehércsokoládéban legalább 30%.",
+    "allergens": "Tej, Szójabab.",
+    "traces": "diófélék (dió, mogyoró, mandula, pisztácia), földimogyoró, glutén.",
+    "nutrition": "Energia 2380 kJ/574 kcal; Zsír: 38g, amelyből telített zsírsavak: 23g; Szénhidrát: 49g, amelyből cukrok: 47g; Rost: 1,2g, Fehérje: 6,5g; Só:0,20g."
+   }
+  ]
+ },
+ "tekercsek": {
+  "subtitle": "(LEÁNYKORI NÉVEN BEJGLIK)",
+  "intro": [
+   "Kedves Vásárlóink!",
+   "Kérjük, hogy karácsonyi rendeléseiket szíveskedjenek mielőbb leadni.",
+   "- telefonon vagy e-mailben: előleg fizetése nélkül adható le rendelés, legkésőbb december 20-ai átvétellel.",
+   "- személyesen: a teljes összeg kifizetésével adható le rendelés, legkésőbb december 22-ei átvétellel.",
+   "December 23. kizárólag személyesen, előleg kifizetésével tudunk tekercsrendelést felvenni, és csak abban az esetben, ha a tekercs mellé tortát és sós süteményt is rendelnek.",
+   "December 24. előrendeléseket tekercsekre sajnos nem áll módunkban felvenni. Ezen a napon kizárólag az üzletben esetlegesen készleten maradt tekercsek vásárlására lesz lehetőség.",
+   "50 db tekercset meghaladó rendelés esetén a fizetés átutalással történik. A fizetéshez díjbekérőt állítunk ki, amelynek elkészítéséhez kérjük adják meg az alábbi adatokat:",
+   "- Magánszemélyek esetén: név, postai cím, telefonszám",
+   "- Cégek esetén: cégnév, székhely és a számlázáshoz szükséges adatok",
+   "A tekercseket csak aznap lehet átvenni, amelyik napra megrendelték.",
+   "Lehetőség szerint a délutáni órákban látogassanak el üzletünkbe, akkor általában kevesebbet kell várakozni!"
+  ],
+  "rolls": [
+   {
+    "name": "Diós mazsolás tekercs",
+    "price": "3 650 Ft/db",
+    "weight": "50 dkg/db",
+    "desc": "Pozsonyi tészta mazsolás, durva diós töltelékkel.",
+    "mark": "dióbél",
+    "keeps": "Minőségét megőrzi a gyártástól 6 hétig, hűvös helyen tárolva!",
+    "slug": "dios-mazsolas-tekercs"
+   },
+   {
+    "name": "Mákos mazsolás tekercs",
+    "price": "3 550 Ft/db",
+    "weight": "50 dkg/db",
+    "desc": "Pozsonyi tészta mazsolás mák töltelékkel.",
+    "mark": "nincs",
+    "keeps": "Minőségét megőrzi a gyártástól 6 hétig, hűvös helyen tárolva!",
+    "slug": "makos-mazsolas-tekercs"
+   },
+   {
+    "name": "Diópürés tekercs",
+    "price": "3 650 Ft/db",
+    "weight": "50 dkg/db",
+    "desc": "Pozsonyi tészta mazsola nélküli diópürével töltve.",
+    "mark": "darált dió",
+    "keeps": "Minőségét megőrzi a gyártástól 6 hétig, hűvös helyen tárolva!",
+    "slug": "diopures-tekercs"
+   },
+   {
+    "name": "Mákpürés tekercs",
+    "price": "3 550 Ft/db",
+    "weight": "50 dkg/db",
+    "desc": "Pozsonyi tészta mazsola nélküli mák töltelékkel.",
+    "mark": "darált mák",
+    "keeps": "Minőségét megőrzi a gyártástól 6 hétig, hűvös helyen tárolva!",
+    "slug": "makpures-tekercs"
+   },
+   {
+    "name": "Gesztenyés-narancsos tekercs",
+    "price": "3 850 Ft/db",
+    "weight": "50 dkg/db",
+    "desc": "Pozsonyi tészta kandírozott narancshéjjal dúsított gesztenyével töltve.",
+    "mark": "kandírozott narancshéjcsík",
+    "keeps": "Minőségét megőrzi a gyártástól 3 hétig, hűvös helyen tárolva!",
+    "slug": "gesztenyes-narancsos-tekercs"
+   },
+   {
+    "name": "Marcipános-narancsos tekercs",
+    "price": "3 850 Ft/db",
+    "weight": "50 dkg/db",
+    "desc": "Pozsonyi tészta kandírozott narancshéjjal dúsított marcipánnal töltve.",
+    "mark": "kandírozott narancshéjkockák",
+    "keeps": "Minőségét megőrzi a gyártástól 4 hétig, hűvös helyen tárolva!",
+    "slug": "marcipanos-narancsos-tekercs"
+   },
+   {
+    "name": "Szilvás-mandulás tekercs",
+    "price": "3 650 Ft/db",
+    "weight": "50 dkg/db",
+    "desc": "Pozsonyi tészta szilvalekvárral és darált mandulával töltve.",
+    "mark": "mandula",
+    "keeps": "Minőségét megőrzi a gyártástól 4 hétig, hűvös helyen tárolva!",
+    "slug": "szilvas-mandulas-tekercs"
+   },
+   {
+    "name": "Zserbó tekercs",
+    "price": "5 000 Ft/db",
+    "weight": "55 dkg/db",
+    "desc": "Pozsonyi tészta baracklekvárral, diós töltelékkel és csokiáthúzással.",
+    "keeps": "Minőségét megőrzi a gyártástól 6 hétig, hűvös helyen tárolva!",
+    "slug": "zserbo-tekercs"
+   }
+  ],
+  "outro": [
+   "Megkérjük Kedves Vendégeinket, hogy a tekercseket lehetőség szerint november végén, december elején vásárolják meg, mivel minőségüket 4-6 hétig megőrzik (kivéve a gesztenyés-narancsos 3 hétig), száraz hűvös helyen tárolva. Így el tudják kerülni az ünnepek előtti napokra jellemző hosszabb sorban állást.",
+   "Köszönjük a megértésüket!",
+   "A tekercseket száraz, hűvös helyen kell tárolni!",
+   "Díszcsomagolás:",
+   "Díszcsomagoló 2 tekercshez: 200 Ft/db",
+   "Felhívjuk Tisztelt Vendégeink figyelmét, hogy termékeinket kizárólag üzletünkben a 1025. Budapest, Szépvölgyi út 50. szám alatt tudják megvásárolni!",
+   "Termékeinket továbbértékesítésre nem áruljuk.",
+   "A máshol vásárolt, általunk készített termékekért felelősséget nem vállalunk."
+  ]
+ },
+ "panasz": [
+  "PANASZKEZELÉSI SZABÁLYZAT",
+  "Daubner Cukrászda Kft.",
+  "Milyen célt szolgál a jelen Szabályzat és kire vonatkozik?",
+  "A Daubner Cukrászda Vendéglátóipari Kft. (székhely: 1025 Budapest, Szépvölgyi út 50.; cégjegyzékszám: 01 09 683282; nyilvántartó bíróság: Fővárosi Törvényszék Cégbírósága; adószám: 11919957-2-41) – a továbbiakban: Daubner – a fogyasztóvédelemről szóló 1997. évi CLV. törvény (Fogy.tv.), illetve a kereskedelemről szóló 2005. évi CLXIV. törvény (Kertv.) figyelembevételével a hozzá beérkezett és a tevékenységével összefüggésben felmerült panaszok kivizsgálását és kezelését a jelen Szabályzat rendelkezései szerint végzi.",
+  "A jelen Szabályzat a vendégekre, megrendelést leadókra, mint fogyasztókra vonatkozik. A Polgári Törvénykönyvről szóló 2013. évi V. törvény (Ptk.) 8:1.§ 3. pontja alapján fogyasztónak minősül a szakmája, önálló foglalkozása vagy üzleti tevékenysége körén kívül eljáró természetes személy, illetve a Fogy.tv. 2.§ a) pontja szerint az önálló foglalkozásán és gazdasági tevékenységén kívül eső célok érdekében eljáró természetes személy, aki árut vesz, rendel, kap, használ, igénybe vesz vagy az áruval kapcsolatos kereskedelmi kommunikáció, ajánlat címzettje.",
+  "Hol elérhető számomra ez a Szabályzat?",
+  "A Daubner Kft. a jelen Panaszkezelési Szabályzatot a mindenki számára hozzáférhető honlapján, a [www.daubnercukraszda.hu](/) weboldalon, valamint a 1025 Budapest, Szépvölgyi út 50. szám alatti üzletében teszi közzé, illetve elérhetővé.",
+  "Hogyan élhetek panasszal?",
+  "Vendégeink az alábbiakban részletezett módon nyújthatnak be panaszt a hozzánk.",
+  "Szóbeli panasz",
+  "Személyesen az üzletben: 1. sz. melléklet kitöltésével",
+  "Fogadási idő: szerdától vasárnapig 09:00 – 19:00 –ig.",
+  "A Társág 1025 Budapest, Szépvölgyi út 50. alatti székhelyén a fogyasztói panaszok intézésére személyes ügyfélszolgálat nem áll rendelkezésre, azonban vendégeink a vásárlók könyvét az üzletben erre a célra igénybe vehetik (lásd. alább).",
+  "Írásbeli panasz",
+  "a) postai úton a 1025 Budapest, Szépvölgyi út 50. szám alatti levelezési címre;",
+  "b) elektronikus levélben a rendeles@daubnercukraszda.hu. e-mail címre.",
+  "c) üzletünkben kihelyezett Vásárlók Könyvébe¹ történő bejegyzéssel.",
+  "Ön természetesen jogosult meghatalmazott útján is eljárni a panaszügyintézés során. Amennyiben Ön egy harmadik személyt bíz meg azzal, hogy a panaszát a Daubner Cukrászdánál megtegye. Ez esetben kérjük, hogy a meghatalmazást teljes bizonyító erejű magánokiratba foglalja (azaz két tanú aláírásával kell ellátni).",
+  "A panaszkezeléshez szükséges információk:",
+  "-történtek rövid ismertetése",
+  "-vásárlási bizonylat (blokk, számla)",
+  "-fénykép a kifogásolt termékről",
+  "A panasz kivizsgáláshoz szükséges visszahozni a panaszos terméket kivizsgálásra/bevizsgálásra. Ezek hiányában a panaszt nem tudjuk elfogadni.",
+  "Hogyan történik a panasz kivizsgálása?",
+  "Panaszát az összes vonatkozó körülmény figyelembevételével vizsgáljuk meg a rendelkezésünkre álló valamennyi információ alapján. A panasz kivizsgálása térítésmentes, ezért a Daubner Cukrászda külön díjat nem számít fel.",
+  "A szóbeli panasz kivizsgálása",
+  "A szóbeli ideértve a telefonon közölt panaszt a Daubner Cukrászda azonnal megvizsgálja, és lehetősége szerint kezeli. Amennyiben Ön a panasz kezelésével nem ért egyet vagy a panasz helyben és azonnal nem orvosolható, a Daubner Cukrászda a panaszról és az azzal kapcsolatos álláspontjáról a Fogy.tv. 17/A.§ (5) bekezdése szerinti jegyzőkönyvet készít (1. sz. melléklet), a panaszt dokumentálja, majd személyesen közölt szóbeli panasz esetén helyben a fogyasztónak átadja.",
+  "Az írásbeli panasz kivizsgálása",
+  "A Daubner Cukrászda az írásbeli panasszal kapcsolatos, indokolással ellátott álláspontját a panasz beérkezését / Vásárlók Könyvébe történő beírását követő 30 (harminc) naptári napon belül köteles érdemben megválaszolni és intézkedni annak közlése iránt az alábbi módokon. Postai úton az Ön lakcímére vagy levelezési címére, illetve amennyiben lehetséges, Önt e-mailben tájékoztatja, amennyiben e-mail cím rendelkezésre áll.",
+  "Amennyiben a Daubner Cukrászda az Ön panaszát nem találja jogosnak, az elutasító álláspontját megindokolja, és szintén megküldi Önnek a fenti módon és határidőben.",
+  "Hogyan tartja nyilván és meddig tárolja a Daubner Cukrászda a panaszokat?",
+  "A Daubner Cukrászda a panaszokról, valamint az azok rendezését, megoldását szolgáló intézkedésekről a jogszabály szerint (belső) nyilvántartást vezet, amely nyilvántartás tartalmazza:",
+  "a) a panasz leírását, a panasz tárgyát képező esemény vagy tény megjelölését,",
+  "b) a panasz benyújtásának, megtételének időpontját,",
+  "c) a panasz rendezésére vagy megoldására szolgáló intézkedés leírását, elutasítás esetén annak",
+  "indokát,",
+  "d) az intézkedés teljesítésének határidejét és a végrehajtásért felelős személy megnevezését,",
+  "e) a panaszra adott válaszlevél postára adásának, az e-mail elküldésének dátumát.",
+  "A panaszról felvett jegyzőkönyvet / panaszának másolatát és a válasz másolati példányát (a Fogy.tv. 17/A.§ (7) bekezdése alapján) 5 (öt) évig megőrizzük és azt az ellenőrző hatóságoknak kérésre bemutatjuk.",
+  "Mit tehetek a panaszom elutasítása esetén?",
+  "Amennyiben a Daubner Cukrászda az Ön panaszát elutasítja vagy a panasz kivizsgálására előírt 30 (harminc) napos törvényi válaszadási határidő eredménytelenül telik el, Ön (ha Fogyasztónak minősül) az alábbi testületekhez, illetve hatóságokhoz fordulhat jogorvoslatért:",
+  "Fővárosi/megyei kormányhivatalok fogyasztóvédelmi szervezeti egységei",
+  "A területileg illetékes fővárosi/megyei kormányhivatalok felsorolása elérhető a [http://www.nfh.hu/teruleti](http://www.nfh.hu/teruleti) honlapon. Az eljáró hatóság mindenesetben a panaszt előterjesztő Vendég (fogyasztó) lakóhelye szerint illetékes kormányhivatal.",
+  "A fogyasztóvédelmi felügyelőség által első fokon intézett ügyekben másodfokon a Nemzeti Fogyasztóvédelmi Hatóság jár el.",
+  "Cím: 1088 Budapest, József krt. 6.",
+  "Levélcím: 1428 Budapest, Pf. 20.",
+  "Telefon: +36 1 459 4800",
+  "Fax: +36 1 210 4677.",
+  "Békéltető Testület",
+  "A területileg illetékes Kereskedelmi és Iparkamara mellett működő békéltető testületek felsorolása elérhető a http://www.ofe.hu/inet/ofe/hu/menu/bekeltetes honlapon.",
+  "Gazdasági és Versenyhivatal",
+  "A GVH a közérdek védelmében a gazdasági versenyt és a fogyasztók optimális védelmét szolgálja. A GVH Ügyfélszolgálati Irodájának elérhetőségei az alábbi linken megtalálhatók: [http://www.gvh.hu/fogyasztoknak/az_ugyfelszolgalati_iroda_elerhetosegei](http://www.gvh.hu/fogyasztoknak/az_ugyfelszolgalati_iroda_elerhetosegei)",
+  "A Fogyasztónak minősülő Ügyfél a fentieken túl bármely szerződésből eredő polgári jogi jogvita esetén, keresettel fordulhat az illetékes bírósághoz.",
+  "Fogyasztónak nem minősülő Ügyfél esetén pedig szintén az illetékes bíróság jár el.",
+  "***",
+  "Hatályos 2026. március 11. napjától",
+  "¹ A Kertv. 5.§ (4) bekezdése szerint",
+  "¹ A Kertv. 5.§ (4) bekezdése szerint"
+ ]
+}

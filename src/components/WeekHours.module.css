@@ -1,0 +1,127 @@
+.wrapper {
+  container-type: inline-size;
+}
+.week {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+.day {
+  display: grid;
+  align-content: space-between;
+  gap: 1.5rem;
+  min-height: 8.5rem;
+  padding: 0.8rem 0.7rem;
+  border-radius: 999px 999px 18px 18px;
+  background: var(--pisztacia);
+  color: var(--kakao);
+}
+.day:not([data-open]) {
+  background: repeating-linear-gradient(
+    -45deg,
+    transparent 0 6px,
+    rgb(58 29 22 / 0.12) 6px 7px
+  );
+  box-shadow: inset 0 0 0 1.5px rgb(58 29 22 / 0.25);
+}
+.day[aria-current="date"] {
+  outline: 3px solid var(--malna);
+  outline-offset: 3px;
+}
+.name {
+  font-family: var(--font-display);
+  font-size: var(--step-0);
+  text-align: center;
+  padding-top: 0.6rem;
+}
+.short {
+  display: none;
+}
+.value {
+  font-weight: 600;
+  font-size: var(--step--1);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.week[data-tone="dark"] .day[data-open] {
+  background: var(--marcipan);
+}
+.week[data-tone="dark"] .day:not([data-open]) {
+  color: var(--vanilia);
+  background: repeating-linear-gradient(-45deg, transparent 0 6px, rgb(246 236 214 / 0.18) 6px 7px);
+  box-shadow: inset 0 0 0 1.5px rgb(246 236 214 / 0.35);
+}
+.week[data-tone="dark"] .day[aria-current="date"] {
+  outline-color: var(--marcipan);
+}
+
+@container (max-width: 720px) {
+  .long {
+    display: none;
+  }
+  .short {
+    display: inline;
+  }
+  .day {
+    min-height: 7rem;
+    padding: 0.6rem 0.2rem;
+  }
+  .value {
+    font-size: 0.72rem;
+    line-height: 1.2;
+  }
+}
+
+/* aranyozott ajtómatrica az üvegen */
+.week[data-tone="decal"] {
+  grid-template-columns: 1fr;
+  gap: 0.15rem;
+}
+.week[data-tone="decal"] .day {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  min-height: 0;
+  padding: 0.15rem 0.35rem;
+  border-radius: 4px;
+  background: none;
+  box-shadow: none;
+  color: var(--majolika-2);
+}
+.week[data-tone="decal"] .day::after {
+  content: "";
+  order: 1;
+  flex: 1;
+  border-bottom: 1.5px dotted color-mix(in srgb, var(--majolika-2) 55%, transparent);
+  translate: 0 -0.3em;
+}
+.week[data-tone="decal"] .name {
+  font-size: var(--step-1);
+  padding: 0;
+  text-align: left;
+}
+.week[data-tone="decal"] .value {
+  order: 2;
+  font-size: var(--step-0);
+}
+.week[data-tone="decal"] .day:not([data-open]) .value {
+  color: var(--rozsa-3);
+}
+.week[data-tone="decal"] .day[aria-current="date"] {
+  outline: none;
+  background: color-mix(in srgb, var(--majolika) 22%, transparent);
+}
+@container (max-width: 720px) {
+  .week[data-tone="decal"] .long {
+    display: inline;
+  }
+  .week[data-tone="decal"] .short {
+    display: none;
+  }
+  .week[data-tone="decal"] .value {
+    font-size: var(--step--1);
+  }
+}

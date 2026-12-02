@@ -1,0 +1,236 @@
+.top {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+}
+.company {
+  display: grid;
+  gap: 0.25rem;
+  font-style: normal;
+}
+.companyName {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--step-2);
+}
+.address {
+  font-size: var(--step-1);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+.holidayGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: start;
+}
+.dayName {
+  font-family: var(--font-body);
+  font-size: var(--step--1);
+  opacity: 0.7;
+  margin-left: 0.3rem;
+}
+.order {
+  padding-block: clamp(3rem, 6vw, 5rem);
+  margin-block: clamp(1rem, 3vw, 2rem);
+}
+.channels {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+  font-size: var(--step-1);
+}
+.channels dt {
+  font-weight: 700;
+}
+.channels dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.channels a {
+  color: var(--marcipan);
+}
+.strong {
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  color: var(--marcipan);
+}
+.mapFig {
+  margin: 0;
+}
+.mapFig img {
+  width: 100%;
+  height: auto;
+  border-radius: 50% 50% 28px 28px / 32% 32% 28px 28px;
+}
+.parkHighlight {
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  line-height: 1.2;
+  color: var(--malna);
+}
+.free {
+  color: var(--pisztacia-mely);
+  font-weight: 700;
+}
+.parkNotes {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.parkNotes li {
+  background: var(--pisztacia-hab);
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  font-weight: 600;
+  font-size: var(--step--1);
+}
+.photo {
+  width: 100%;
+  height: auto;
+  border-radius: 28px;
+}
+/* szabályzatok: két egyforma kártya */
+.docs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 2rem);
+  align-items: stretch;
+}
+.doc {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  border-radius: 28px;
+  background: var(--habcsok);
+  color: var(--tinta);
+}
+.docDark {
+  background: var(--zsolnay);
+  color: var(--habcsok);
+}
+.docTitle {
+  font-size: var(--step-2);
+  line-height: 1.08;
+  color: inherit;
+  max-width: 20ch;
+}
+.docText {
+  margin: 0;
+  font-size: var(--step-0);
+  line-height: 1.6;
+  max-width: 54ch;
+  color: rgb(253 244 239 / 0.82);
+}
+.docMeta {
+  display: grid;
+  margin: 0;
+  border-top: 1px solid rgb(255 255 255 / 0.14);
+}
+.docMeta div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid rgb(255 255 255 / 0.14);
+}
+.docMeta dt {
+  color: rgb(253 244 239 / 0.7);
+}
+.docMeta dd {
+  margin: 0;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.docButton {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 16px;
+  text-decoration: none;
+  font-weight: 600;
+  background: var(--rozsa);
+  color: var(--zsolnay);
+  transition: background-color 0.25s, transform 0.4s var(--ease-out);
+}
+.docButton small {
+  font-weight: 400;
+  opacity: 0.75;
+}
+.docButton:hover {
+  transform: translateY(-2px);
+  background: var(--rozsa-2);
+}
+.docDark .docButton {
+  background: var(--majolika);
+  color: var(--tinta);
+}
+.docDark .docButton:hover {
+  background: var(--majolika-2);
+}
+.doc:not(.docDark) > .docButton:first-of-type {
+  margin-top: 0;
+}
+.reportTeaser {
+  flex: 1;
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+  padding: 1.25rem;
+  border-radius: 20px;
+  background: var(--rozsa);
+}
+.teaserLabel {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--zsolnay);
+}
+.teaserStats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+}
+.teaserStats div {
+  display: grid;
+  align-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: 16px;
+  background: var(--habcsok);
+}
+.teaserStats dt {
+  font-size: var(--step--1);
+  line-height: 1.3;
+  color: rgb(42 29 26 / 0.75);
+}
+.teaserStats dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--step-1);
+  white-space: nowrap;
+  letter-spacing: -0.03em;
+  color: var(--meggy);
+}
+.docButtonEnd {
+  margin-top: 0 !important;
+}
+@media (max-width: 860px) {
+  .top,
+  .holidayGrid,
+  .docs {
+    grid-template-columns: 1fr;
+  }
+}
